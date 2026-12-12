@@ -10,7 +10,15 @@ I investigate payment and settlement exceptions, build controls that can be chec
 
 [Portfolio](https://rydham-patel-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rydham-patel92/) · [Email](mailto:rydhampatel92@gmail.com) · [GitHub activity](https://github.com/rpate2000#contribution-graph)
 
-## 01 / Run a case
+## 01 / Play the Operations Arcade
+
+[![Open the Operations Arcade with two playable games](./arcade-signal.svg)](https://rpate2000.github.io/rpate2000/)
+
+[**Trace the Payment**](https://rpate2000.github.io/rpate2000/) · [**Metric Detective**](https://rpate2000.github.io/rpate2000/#metric)
+
+Two scored three-round games: reconcile a payment trail or catch mistakes in a dashboard. No sign-in. Prefer to stay on GitHub? Try the quick case below.
+
+### 01 / Run a case
 
 **A cross-border payment was instructed for USD 4,000. The beneficiary received USD 3,985.** The available records explain USD 9 in deductions. Another USD 6 is not attributed to any party.
 

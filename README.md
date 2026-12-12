@@ -18,64 +18,64 @@ Grouped by how I use them. Select a badge to see relevant project evidence or pr
 
 **Payments & reconciliation**
 
-[![SWIFT Payments](https://img.shields.io/static/v1?label=&message=SWIFT+Payments&color=136552&style=flat-square)](https://rpate2000.github.io/swift-charge-transparency/)
-[![MT / MX](https://img.shields.io/static/v1?label=&message=MT+%2F+MX&color=136552&style=flat-square)](https://rpate2000.github.io/mx-field-lineage/)
-[![ISO 20022](https://img.shields.io/static/v1?label=&message=ISO+20022&color=136552&style=flat-square)](https://rpate2000.github.io/mx-field-lineage/)
-[![Cross-Border Wires](https://img.shields.io/static/v1?label=&message=Cross-Border+Wires&color=136552&style=flat-square)](https://rpate2000.github.io/swift-charge-transparency/)
-[![Wire Repair](https://img.shields.io/static/v1?label=&message=Wire+Repair&color=136552&style=flat-square)](https://rpate2000.github.io/swift-charge-transparency/)
-[![Payment Investigations](https://img.shields.io/static/v1?label=&message=Payment+Investigations&color=136552&style=flat-square)](https://rpate2000.github.io/swift-charge-transparency/)
-[![Nostro / Vostro](https://img.shields.io/static/v1?label=&message=Nostro+%2F+Vostro&color=136552&style=flat-square)](https://rpate2000.github.io/payment-reconciliation-lab/)
-[![Account Reconciliation](https://img.shields.io/static/v1?label=&message=Account+Reconciliation&color=136552&style=flat-square)](https://rpate2000.github.io/payment-reconciliation-lab/)
-[![Cash Breaks](https://img.shields.io/static/v1?label=&message=Cash+Breaks&color=136552&style=flat-square)](https://rpate2000.github.io/payment-reconciliation-lab/)
+[![SWIFT Payments](./skill-badges/01-swift-payments.svg)](https://rpate2000.github.io/swift-charge-transparency/)
+[![MT / MX](./skill-badges/02-mt-mx.svg)](https://rpate2000.github.io/mx-field-lineage/)
+[![ISO 20022](./skill-badges/03-iso-20022.svg)](https://rpate2000.github.io/mx-field-lineage/)
+[![Cross-Border Wires](./skill-badges/04-cross-border-wires.svg)](https://rpate2000.github.io/swift-charge-transparency/)
+[![Wire Repair](./skill-badges/05-wire-repair.svg)](https://rpate2000.github.io/swift-charge-transparency/)
+[![Payment Investigations](./skill-badges/06-payment-investigations.svg)](https://rpate2000.github.io/swift-charge-transparency/)
+[![Nostro / Vostro](./skill-badges/07-nostro-vostro.svg)](https://rpate2000.github.io/payment-reconciliation-lab/)
+[![Account Reconciliation](./skill-badges/08-account-reconciliation.svg)](https://rpate2000.github.io/payment-reconciliation-lab/)
+[![Cash Breaks](./skill-badges/09-cash-breaks.svg)](https://rpate2000.github.io/payment-reconciliation-lab/)
 
 **Capital markets & settlement**
 
-[![Securities Settlement](https://img.shields.io/static/v1?label=&message=Securities+Settlement&color=244F87&style=flat-square)](https://rpate2000.github.io/settlement-cutoff-lab/)
-[![Settlement Fails](https://img.shields.io/static/v1?label=&message=Settlement+Fails&color=244F87&style=flat-square)](https://rpate2000.github.io/settlement-cutoff-lab/)
-[![CDS / DTC](https://img.shields.io/static/v1?label=&message=CDS+%2F+DTC&color=244F87&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#skills)
-[![Corporate Actions](https://img.shields.io/static/v1?label=&message=Corporate+Actions&color=244F87&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#experience)
-[![Fixed Income](https://img.shields.io/static/v1?label=&message=Fixed+Income&color=244F87&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#experience)
-[![ETFs](https://img.shields.io/static/v1?label=&message=ETFs&color=244F87&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#experience)
-[![Derivatives Operations](https://img.shields.io/static/v1?label=&message=Derivatives+Operations&color=244F87&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#experience)
+[![Securities Settlement](./skill-badges/10-securities-settlement.svg)](https://rpate2000.github.io/settlement-cutoff-lab/)
+[![Settlement Fails](./skill-badges/11-settlement-fails.svg)](https://rpate2000.github.io/settlement-cutoff-lab/)
+[![CDS / DTC](./skill-badges/12-cds-dtc.svg)](https://rydham-patel-portfolio.vercel.app/#skills)
+[![Corporate Actions](./skill-badges/13-corporate-actions.svg)](https://rydham-patel-portfolio.vercel.app/#experience)
+[![Fixed Income](./skill-badges/14-fixed-income.svg)](https://rydham-patel-portfolio.vercel.app/#experience)
+[![ETFs](./skill-badges/15-etfs.svg)](https://rydham-patel-portfolio.vercel.app/#experience)
+[![Derivatives Operations](./skill-badges/16-derivatives-operations.svg)](https://rydham-patel-portfolio.vercel.app/#experience)
 
 **Risk, KYC & controls**
 
-[![KYC Onboarding](https://img.shields.io/static/v1?label=&message=KYC+Onboarding&color=774D1E&style=flat-square)](https://kyc-onboarding-control-tower-rp.guidingporcupine32.chatgpt.site/)
-[![SEBI / AMFI Compliance](https://img.shields.io/static/v1?label=&message=SEBI+%2F+AMFI+Compliance&color=774D1E&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#experience)
-[![Portfolio Reviews](https://img.shields.io/static/v1?label=&message=Portfolio+Reviews&color=774D1E&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#experience)
-[![Stress-Testing Support](https://img.shields.io/static/v1?label=&message=Stress-Testing+Support&color=774D1E&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#experience)
-[![Scenario Analysis](https://img.shields.io/static/v1?label=&message=Scenario+Analysis&color=774D1E&style=flat-square)](https://rpate2000.github.io/settlement-cutoff-lab/)
-[![Operational Controls](https://img.shields.io/static/v1?label=&message=Operational+Controls&color=774D1E&style=flat-square)](https://rpate2000.github.io/payment-acceptance-incident-lab/)
-[![SLA Monitoring](https://img.shields.io/static/v1?label=&message=SLA+Monitoring&color=774D1E&style=flat-square)](https://kyc-onboarding-control-tower-rp.guidingporcupine32.chatgpt.site/)
+[![KYC Onboarding](./skill-badges/17-kyc-onboarding.svg)](https://kyc-onboarding-control-tower-rp.guidingporcupine32.chatgpt.site/)
+[![SEBI / AMFI Compliance](./skill-badges/18-sebi-amfi-compliance.svg)](https://rydham-patel-portfolio.vercel.app/#experience)
+[![Portfolio Reviews](./skill-badges/19-portfolio-reviews.svg)](https://rydham-patel-portfolio.vercel.app/#experience)
+[![Stress-Testing Support](./skill-badges/20-stress-testing-support.svg)](https://rydham-patel-portfolio.vercel.app/#experience)
+[![Scenario Analysis](./skill-badges/21-scenario-analysis.svg)](https://rpate2000.github.io/settlement-cutoff-lab/)
+[![Operational Controls](./skill-badges/22-operational-controls.svg)](https://rpate2000.github.io/payment-acceptance-incident-lab/)
+[![SLA Monitoring](./skill-badges/23-sla-monitoring.svg)](https://kyc-onboarding-control-tower-rp.guidingporcupine32.chatgpt.site/)
 
 **Business analysis & delivery**
 
-[![Requirements Gathering](https://img.shields.io/static/v1?label=&message=Requirements+Gathering&color=6A4285&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#experience)
-[![UAT & Test Cases](https://img.shields.io/static/v1?label=&message=UAT+%26+Test+Cases&color=6A4285&style=flat-square)](https://rpate2000.github.io/payment-acceptance-incident-lab/)
-[![SOP Documentation](https://img.shields.io/static/v1?label=&message=SOP+Documentation&color=6A4285&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#experience)
-[![Process Improvement](https://img.shields.io/static/v1?label=&message=Process+Improvement&color=6A4285&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#experience)
-[![Data Governance](https://img.shields.io/static/v1?label=&message=Data+Governance&color=6A4285&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#experience)
-[![Stakeholder Handoffs](https://img.shields.io/static/v1?label=&message=Stakeholder+Handoffs&color=6A4285&style=flat-square)](https://rpate2000.github.io/payment-acceptance-incident-lab/)
+[![Requirements Gathering](./skill-badges/24-requirements-gathering.svg)](https://rydham-patel-portfolio.vercel.app/#experience)
+[![UAT & Test Cases](./skill-badges/25-uat-test-cases.svg)](https://rpate2000.github.io/payment-acceptance-incident-lab/)
+[![SOP Documentation](./skill-badges/26-sop-documentation.svg)](https://rydham-patel-portfolio.vercel.app/#experience)
+[![Process Improvement](./skill-badges/27-process-improvement.svg)](https://rydham-patel-portfolio.vercel.app/#experience)
+[![Data Governance](./skill-badges/28-data-governance.svg)](https://rydham-patel-portfolio.vercel.app/#experience)
+[![Stakeholder Handoffs](./skill-badges/29-stakeholder-handoffs.svg)](https://rpate2000.github.io/payment-acceptance-incident-lab/)
 
 **BI, reporting & automation**
 
-[![Advanced Excel](https://img.shields.io/static/v1?label=&message=Advanced+Excel&color=932F48&style=flat-square)](https://rpate2000.github.io/settlement-cutoff-lab/)
-[![VBA](https://img.shields.io/static/v1?label=&message=VBA&color=932F48&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#experience)
-[![Power Query](https://img.shields.io/static/v1?label=&message=Power+Query&color=932F48&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#experience)
-[![Power BI](https://img.shields.io/static/v1?label=&message=Power+BI&color=932F48&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#skills)
-[![Tableau](https://img.shields.io/static/v1?label=&message=Tableau&color=932F48&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#skills)
-[![KPI Dashboards](https://img.shields.io/static/v1?label=&message=KPI+Dashboards&color=932F48&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#experience)
-[![Reporting Automation](https://img.shields.io/static/v1?label=&message=Reporting+Automation&color=932F48&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#experience)
-[![Workforce Forecasting](https://img.shields.io/static/v1?label=&message=Workforce+Forecasting&color=932F48&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#experience)
-[![Data Modeling](https://img.shields.io/static/v1?label=&message=Data+Modeling&color=932F48&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#skills)
+[![Advanced Excel](./skill-badges/30-advanced-excel.svg)](https://rpate2000.github.io/settlement-cutoff-lab/)
+[![VBA](./skill-badges/31-vba.svg)](https://rydham-patel-portfolio.vercel.app/#experience)
+[![Power Query](./skill-badges/32-power-query.svg)](https://rydham-patel-portfolio.vercel.app/#experience)
+[![Power BI](./skill-badges/33-power-bi.svg)](https://rydham-patel-portfolio.vercel.app/#skills)
+[![Tableau](./skill-badges/34-tableau.svg)](https://rydham-patel-portfolio.vercel.app/#skills)
+[![KPI Dashboards](./skill-badges/35-kpi-dashboards.svg)](https://rydham-patel-portfolio.vercel.app/#experience)
+[![Reporting Automation](./skill-badges/36-reporting-automation.svg)](https://rydham-patel-portfolio.vercel.app/#experience)
+[![Workforce Forecasting](./skill-badges/37-workforce-forecasting.svg)](https://rydham-patel-portfolio.vercel.app/#experience)
+[![Data Modeling](./skill-badges/38-data-modeling.svg)](https://rydham-patel-portfolio.vercel.app/#skills)
 
 **Portfolio & tool familiarity**
 
-[![SQL / SQLite · Foundational](https://img.shields.io/static/v1?label=&message=SQL+%2F+SQLite+%C2%B7+Foundational&color=485971&style=flat-square)](https://rpate2000.github.io/payment-reconciliation-lab/)
-[![Python · Portfolio](https://img.shields.io/static/v1?label=&message=Python+%C2%B7+Portfolio&color=485971&style=flat-square)](https://rpate2000.github.io/risk-lens-credit-analytics/)
-[![DAX · Portfolio](https://img.shields.io/static/v1?label=&message=DAX+%C2%B7+Portfolio&color=485971&style=flat-square)](https://github.com/rpate2000/Bloomberg-Terminal-Analytics-Project)
-[![Bloomberg · Familiarity](https://img.shields.io/static/v1?label=&message=Bloomberg+%C2%B7+Familiarity&color=485971&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#skills)
-[![Reuters · Familiarity](https://img.shields.io/static/v1?label=&message=Reuters+%C2%B7+Familiarity&color=485971&style=flat-square)](https://rydham-patel-portfolio.vercel.app/#skills)
+[![SQL / SQLite · Foundational](./skill-badges/39-sql-sqlite-foundational.svg)](https://rpate2000.github.io/payment-reconciliation-lab/)
+[![Python · Portfolio](./skill-badges/40-python-portfolio.svg)](https://rpate2000.github.io/risk-lens-credit-analytics/)
+[![DAX · Portfolio](./skill-badges/41-dax-portfolio.svg)](https://github.com/rpate2000/Bloomberg-Terminal-Analytics-Project)
+[![Bloomberg · Familiarity](./skill-badges/42-bloomberg-familiarity.svg)](https://rydham-patel-portfolio.vercel.app/#skills)
+[![Reuters · Familiarity](./skill-badges/43-reuters-familiarity.svg)](https://rydham-patel-portfolio.vercel.app/#skills)
 
 ## 01 / Play the Operations Arcade
 

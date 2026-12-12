@@ -10,7 +10,7 @@ I investigate payment and settlement exceptions, build controls that can be chec
 
 [Portfolio](https://rydham-patel-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rydham-patel92/) · [Email](mailto:rydhampatel92@gmail.com) · [GitHub activity](https://github.com/rpate2000#contribution-graph)
 
-[**Evidence ↓**](#evidence-at-a-glance) · [Skills](#skills-at-a-glance) · [Play the Arcade](#01--play-the-operations-arcade) · [Browse the workbenches](#02--open-a-workbench) · [3D City](#05--contribution-city)
+[**Evidence ↓**](#evidence-at-a-glance) · [Skills](#skills-at-a-glance) · [Play the Arcade](#01--play-the-operations-arcade) · [Browse the workbenches](#02--open-a-workbench)
 
 ## Evidence at a glance
 
@@ -167,13 +167,7 @@ Retries belong in an attempt-level metric, not the denominator of a first-attemp
 Compare queue rules on the same set of simulated days before attributing improvement to more staff or more cash. [Open the settlement simulator](https://rpate2000.github.io/settlement-cutoff-lab/).
 </details>
 
-## 05 / Contribution City
-
-[![Open the interactive 3D Contribution City](./city-launch.svg)](https://rpate2000.github.io/rpate2000/contribution-city.html)
-
-[**Explore the 3D city →**](https://rpate2000.github.io/rpate2000/contribution-city.html) · Drag to orbit, zoom into active dates, and inspect any building. Each building represents one contribution from a dated snapshot of GitHub’s public calendar. Inspired by [Samuel Rizzon’s Git City](https://github.com/srizzon/git-city); this is an independent recreation of my calendar, not a building claimed on his service.
-
-## 06 / Repository activity
+## 05 / Repository activity
 
 These badges show the latest commit dates for three public projects. GitHub’s own calendar below is the source for contribution totals.
 

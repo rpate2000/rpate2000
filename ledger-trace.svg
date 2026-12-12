@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 318" width="1060" height="318" role="img" aria-labelledby="title desc">
+<title id="title">Operations research, from exception to evidence</title>
+<desc id="desc">An isometric trace of a payment ledger and a bank statement converging into a verified match. Illustration, not operational data.</desc>
+<defs>
+<linearGradient id="panel" x2="100%" y2="100%"><stop stop-color="#102d2a"/><stop offset="1" stop-color="#081c1d"/></linearGradient>
+<linearGradient id="top" x2="100%" y2="100%"><stop stop-color="#638e78"/><stop offset="1" stop-color="#284d44"/></linearGradient>
+<linearGradient id="node" x2="100%" y2="100%"><stop stop-color="#a8caa3"/><stop offset="1" stop-color="#507a60"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#417960" stop-opacity=".7"/><stop offset="1" stop-color="#143b36" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="54" height="30" patternUnits="userSpaceOnUse"><path d="M0 15 27 0l27 15-27 15z" stroke="#658c79" stroke-opacity=".23" fill="none"/></pattern>
+<clipPath id="border"><rect x="1" y="1" width="1058" height="316" rx="17"/></clipPath>
+<style>
+.flow-mark{stroke-dasharray:11 201;animation:route 4.2s ease-in-out 1 both;opacity:.95}
+.check-node{transform-box:fill-box;transform-origin:center;animation:lift 4.2s ease-in-out 1 both}
+@keyframes route{0%{stroke-dashoffset:201;opacity:0}30%{opacity:.95}85%,100%{stroke-dashoffset:0;opacity:.82}}
+@keyframes lift{0%,48%,100%{transform:translateY(0)}71%{transform:translateY(-10px)}}
+@media(prefers-reduced-motion:reduce){.flow-mark,.check-node{animation:none}}
+</style>
+</defs>
+<g clip-path="url(#border)">
+<path d="M0 0h1060v318H0z" fill="url(#panel)"/>
+<ellipse cx="786" cy="157" rx="315" ry="183" fill="url(#glow)"/>
+<rect x="515" y="17" width="545" height="296" fill="url(#grid)"/>
+<path d="M32 39V27h13M1015 27h13v12M32 278v12h13m970 0h13v-12" fill="none" stroke="#8aae8d" opacity=".67"/>
+<path d="M55 252h437" stroke="#72927e" opacity=".55"/>
+<circle cx="61" cy="62" r="4" fill="#d7eab8"/>
+<text x="75" y="67" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2" fill="#d1e1b7">BANKING OPERATIONS RESEARCH</text>
+<text x="54" y="135" fill="#f5f2df" font-family="Georgia,serif" font-size="53">From exception</text>
+<text x="54" y="193" fill="#cfe4ac" font-family="Georgia,serif" font-style="italic" font-size="55">to evidence.</text>
+<text x="56" y="229" font-family="monospace" font-size="14" letter-spacing="1.5" fill="#bdceba">PAYMENTS / SETTLEMENT / ANALYTICS</text>
+<text x="56" y="276" font-family="monospace" font-size="12" letter-spacing="2" fill="#adc2a8">RYDHAM PATEL  /  CASE STUDY COLLECTION</text>
+<!-- Isometric rails: two observation streams join one independently verified match. -->
+<path d="M607 113 705 168 792 219 916 149l70 40M680 71l101 57 56-31 79 52" fill="none" stroke="#132e29" stroke-width="9" stroke-linecap="round"/>
+<path d="M607 113 705 168 792 219 916 149l70 40M680 71l101 57 56-31 79 52" fill="none" stroke="#b4cb9d" stroke-width="2.4" stroke-linecap="round"/>
+<path class="flow-mark" d="M607 113 705 168 792 219 916 149M680 71l101 57 56-31 79 52" fill="none" stroke="#eaffcb" stroke-width="4" stroke-linecap="round"/>
+<g stroke="#739783" stroke-width="1.1" stroke-linejoin="round">
+<path d="M557 107l50-28 49 28-49 28z" fill="url(#top)"/><path d="M557 107v17l50 28v-17z" fill="#426b5c"/><path d="M607 135v17l49-28v-17z" fill="#203f39"/>
+<path d="M630 66l50-28 50 28-50 28z" fill="url(#top)"/><path d="M630 66v17l50 28V94z" fill="#426b5c"/><path d="M680 94v17l50-28V66z" fill="#203f39"/>
+<path d="M574 103l24-14 44 24M584 109l24-14 13 7M596 116l24-14 13 7M648 65l30-17 27 15m-48 8 30-17m-19 23 30-17" fill="none" stroke="#d3e6bd" opacity=".9"/>
+</g>
+<g class="check-node" stroke-linejoin="round">
+<path d="M866 144l50-28 50 28-50 28z" fill="url(#node)" stroke="#d0e6ae" stroke-width="1.6"/>
+<path d="M866 144v25l50 28v-25z" fill="#537e67" stroke="#adcba6"/><path d="M916 172v25l50-28v-25z" fill="#294b43" stroke="#adcba6"/>
+<path d="m892 147 17 9 33-19" fill="none" stroke="#eaf6d2" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g fill="#c8e7a3"><circle cx="705" cy="168" r="4"/><circle cx="792" cy="219" r="4"/><circle cx="837" cy="97" r="4"/><circle cx="986" cy="189" r="4"/></g>
+<g font-family="monospace" font-size="12" letter-spacing="1.1" fill="#dae7c2" font-weight="700">
+<text x="565" y="175">01  LEDGER</text><text x="744" y="66">02  BANK RECORD</text><text x="876" y="229">03  VERIFIED MATCH</text>
+</g>
+</g>
+<rect x="1" y="1" width="1058" height="316" rx="17" fill="none" stroke="#3d6557" stroke-width="2"/>
+</svg>

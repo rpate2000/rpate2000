@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="239" viewBox="0 0 1080 239" role="img" aria-labelledby="t">
+<title id="t">Simulated workbench results: checkout failure 4.3% to 33.0%, settlement misses 56 to 44, and credit cases flagged 122 to 159.</title>
+<style>.under{transform-origin:left;transform-box:fill-box;animation:paint .9s ease-out both}.second{animation-delay:.12s}.third{animation-delay:.24s}@keyframes paint{from{transform:scaleX(.06)}}@media(prefers-reduced-motion:reduce){.under{animation:none}}</style>
+<rect x="1" y="1" width="1078" height="237" rx="13" fill="#f4efff" stroke="#7a65a0" stroke-width="2"/><path d="M22 55H1058M22 211H1058M362 55V211M719 55V211" stroke="#85729f"/>
+<text x="23" y="36" font-family="Menlo,monospace" font-size="17" letter-spacing="2" fill="#33214f">EXHIBITS / THREE SIMULATED RESULTS</text>
+<g font-family="Menlo,monospace" font-size="16" fill="#352154"><text x="25" y="88">A / CHECKOUT</text><text x="385" y="88">B / SETTLEMENT</text><text x="742" y="88">C / CREDIT REVIEW</text></g>
+<g font-family="Georgia,serif" font-size="48" fill="#25173e"><text x="23" y="149">4.3% → 33.0%</text><text x="384" y="149">56 → 44</text><text x="741" y="149">122 → 159</text></g>
+<rect class="under" x="24" y="162" width="300" height="4" rx="2" fill="#d85b43"/><rect class="under second" x="384" y="162" width="163" height="4" rx="2" fill="#7255c4"/><rect class="under third" x="741" y="162" width="226" height="4" rx="2" fill="#137a70"/>
+<g font-family="system-ui,sans-serif" font-size="17" fill="#49365e"><text x="24" y="196">Saved-card failure rate</text><text x="384" y="196">Median missed settlements</text><text x="741" y="196">Cases flagged, same review slots</text></g>
+</svg>

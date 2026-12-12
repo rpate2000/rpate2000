@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="154" viewBox="0 0 1080 154" role="img" aria-labelledby="t">
+<title id="t">Open the Operations Arcade, with two playable activities.</title>
+<style>.arrow{animation:enter .95s ease-out both}@keyframes enter{from{transform:translateX(-14px);opacity:.3}}@media(prefers-reduced-motion:reduce){.arrow{animation:none}}</style>
+<rect x="1" y="1" width="1078" height="152" rx="14" fill="#f8aa94" stroke="#36204d" stroke-width="2"/>
+<path d="M834 14v126" stroke="#432b55" stroke-dasharray="5 5"/>
+<circle cx="834" cy="1" r="8" fill="#f8f4fd" stroke="#36204d"/><circle cx="834" cy="153" r="8" fill="#f8f4fd" stroke="#36204d"/>
+<text x="27" y="32" font-family="Menlo,monospace" font-size="16" letter-spacing="2.7" fill="#412750">INTERACTIVE INSERT / TWO CASES</text>
+<text x="25" y="91" font-family="Georgia,serif" font-size="53" letter-spacing="-1.4" fill="#261333">Operations Arcade</text>
+<text x="28" y="125" font-family="system-ui,sans-serif" font-size="18" fill="#382343">Trace a payment or debug a metric. Three rounds each.</text>
+<g class="arrow" stroke="#301943" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="947" cy="77" r="38"/><path d="M931 77h32m-11-11 11 11-11 11"/></g>
+</svg>

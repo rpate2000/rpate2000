@@ -1,5 +1,5 @@
 <picture>
-  <img src="./operations-terminal.svg" alt="Rydham Patel’s Operations Terminal: follow the money, trace the exception, and show the evidence." width="100%">
+  <img src="./review-cover.svg" alt="The Operations Review by Rydham Patel: follow the money, trace the exception, and show the evidence." width="100%">
 </picture>
 
 # Rydham Patel
@@ -12,9 +12,11 @@ I investigate payment and settlement exceptions, build controls that can be chec
 
 [**Evidence ↓**](#evidence-at-a-glance) · [Skills](#skills-at-a-glance) · [Play the Arcade](#01--play-the-operations-arcade) · [Browse the workbenches](#02--open-a-workbench)
 
+> **Start here:** [Read the evidence](#evidence-at-a-glance) to see the results, [browse the workbenches](#02--open-a-workbench) for the methods, or [play a case](#01--play-the-operations-arcade) to make the call yourself.
+
 ## Evidence at a glance
 
-![Evidence board: checkout failure 4.3% to 33.0%; median settlement misses 56 to 44; credit cases flagged 122 to 159.](./evidence-board.svg)
+![Evidence board: checkout failure 4.3% to 33.0%; median settlement misses 56 to 44; credit cases flagged 122 to 159.](./review-evidence.svg)
 
 - [**Checkout incident**](https://rpate2000.github.io/payment-acceptance-incident-lab/): saved-card first-attempt failures rose from **4.3% to 33.0%** during the simulated incident. Compare routes and inspect the recovery checks.
 - [**Settlement cutoff**](https://rpate2000.github.io/settlement-cutoff-lab/): in the combined-disruption scenario, adding one analyst reduced median missed settlements from **56 to 44** at the same opening cash.
@@ -87,7 +89,7 @@ Grouped by how I use them. Select a badge to see relevant project evidence or pr
 
 ## 01 / Play the Operations Arcade
 
-[![Open the Operations Arcade with two playable games](./arcade-signal.svg)](https://rpate2000.github.io/rpate2000/)
+[![Open the Operations Arcade with two playable games](./review-arcade.svg)](https://rpate2000.github.io/rpate2000/)
 
 [**Trace the Payment**](https://rpate2000.github.io/rpate2000/) · [**Metric Detective**](https://rpate2000.github.io/rpate2000/#metric)
 

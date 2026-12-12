@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="168" viewBox="0 0 1056 168" role="img" aria-labelledby="title">
+<title id="title">Open the interactive 3D Contribution City</title>
+<defs><linearGradient id="sky"><stop stop-color="#101b32"/><stop offset="1" stop-color="#21464d"/></linearGradient><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#97d5d2" opacity=".19"/></pattern></defs>
+<style>.light{animation:glow 1.55s ease-out both}@keyframes glow{from{opacity:.2}to{opacity:1}}@media(prefers-reduced-motion:reduce){.light{animation:none}}</style>
+<rect x="1" y="1" width="1054" height="166" rx="18" fill="url(#sky)" stroke="#456e79"/>
+<rect x="1" y="1" width="1054" height="166" rx="18" fill="url(#grid)"/>
+<text x="30" y="34" fill="#b7ffdf" font-size="15" font-family="monospace" letter-spacing="3">RPATE2000 / PUBLIC GITHUB ACTIVITY</text>
+<text x="27" y="92" fill="#f2f9fc" font-size="49" font-family="Georgia,serif">Contribution City</text>
+<text x="30" y="131" fill="#d2e9ee" font-size="18" font-family="system-ui,sans-serif">Orbit · Zoom · Inspect buildings →</text>
+<path d="M592 122l151-78 203 49-143 60z" fill="#254d56" stroke="#699898"/>
+<g stroke="#0a2b37" stroke-width="1">
+<path d="M633 83v32l43 13V96z" fill="#357575"/><path d="M676 96v32l36-20V76z" fill="#215152"/><path d="M633 83l35-20 44 13-36 20z" fill="#93dec0"/>
+<path d="M706 50v56l51 16V66z" fill="#755680"/><path d="M757 66v56l40-22V44z" fill="#523c62"/><path d="M706 50l40-22 51 16-40 22z" fill="#d9b8ff"/>
+<path d="M795 75v44l43 14V89z" fill="#9b5d45"/><path d="M838 89v44l33-18V72z" fill="#6b3f30"/><path d="M795 75l33-18 43 15-33 17z" fill="#edbf92"/>
+<path d="M861 81v21l29 9V90z" fill="#396b87"/><path d="M890 90v21l27-14V76z" fill="#264957"/><path d="M861 81l26-14 30 9-27 14z" fill="#a6d8f0"/>
+</g>
+<g class="light" stroke="#ffe7a8" stroke-width="3" stroke-linecap="round"><path d="M716 70l29 9m-29 0 29 9m-29 0 29 9m-29 0 29 9"/><path d="M802 92l26 8m-26 1 26 8m-26 1 26 8"/><path d="M641 98l25 8m-25 0 25 8"/><path d="M868 91l14 5"/></g>
+<circle cx="993" cy="81" r="25" fill="#b8ffe4"/><path d="M982 81h20m-8-8 8 8-8 8" fill="none" stroke="#14322d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

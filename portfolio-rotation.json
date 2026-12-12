@@ -14,7 +14,8 @@
     "swift-charge-transparency",
     "mx-field-lineage",
     "payment-reconciliation-lab",
-    "kyc-onboarding-control-tower"
+    "kyc-onboarding-control-tower",
+    "service-cost-to-serve-powerbi"
   ],
   "days": {
     "2026-12-13": [
@@ -24,6 +25,10 @@
     "2026-12-14": [
       "retail-metric-contract-gate",
       "mandate-drift-evidence-book"
+    ],
+    "2026-12-15": [
+      "service-cost-to-serve-powerbi",
+      "payment-acceptance-incident-lab"
     ]
   },
   "projects": {
@@ -278,6 +283,28 @@
         ]
       ],
       "demo": "https://kyc-onboarding-control-tower-rp.guidingporcupine32.chatgpt.site/"
+    },
+    "service-cost-to-serve-powerbi": {
+      "title": "Service Cost-to-Serve | Power BI",
+      "label": "POWER BI / SERVICE ECONOMICS",
+      "description": "Trace whether lower-cost self-service entries actually lower end-to-end labor costs. The editable Power BI report breaks out channel mix, repeat contacts, and cohort unit costs.",
+      "tags": [
+        "Power BI",
+        "Power Query",
+        "DAX",
+        "SQLite"
+      ],
+      "metrics": [
+        [
+          "597,860",
+          "Synthetic journey and contact rows"
+        ],
+        [
+          "35.3% → 39.0%",
+          "Seven-day repeat rate"
+        ]
+      ],
+      "demo": "https://rpate2000.github.io/service-cost-to-serve-powerbi/"
     }
   }
 }

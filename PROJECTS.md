@@ -4,6 +4,7 @@ Public case studies with reproducible synthetic data. This catalogue is separate
 
 | Case study | What it demonstrates | Open |
 | --- | --- | --- |
+| Service Cost-to-Serve · Power BI | Native report pages, Power Query, DAX and cost-variance decomposition. | [Case brief](https://rpate2000.github.io/service-cost-to-serve-powerbi/) · [Editable project and source](https://github.com/rpate2000/service-cost-to-serve-powerbi) |
 | Record Date Forensics | Follow a late record-date correction and compare original and restated allocations. A small net adjustment hides a much larger amount of gross corrections. | [Demo](https://rpate2000.github.io/record-date-forensics/) · [Code](https://github.com/rpate2000/record-date-forensics) |
 | Interval Capacity Studio | Compare time-split demand forecasts and drill into half-hour staffing gaps. Lower forecast error alone does not guarantee better coverage. | [Demo](https://rpate2000.github.io/interval-capacity-studio/) · [Code](https://github.com/rpate2000/interval-capacity-studio) |
 | Retail Metric Contract Gate | Review a candidate retail KPI against the approved definition. Inspect how duplicate joins, late evidence and changes in scope distort the result. | [Demo](https://rpate2000.github.io/retail-metric-contract-gate/) · [Code](https://github.com/rpate2000/retail-metric-contract-gate) |

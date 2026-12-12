@@ -40,6 +40,14 @@ Investigate payment and settlement exceptions, build controls that can be checke
 
 [Project files](https://github.com/rpate2000/Bloomberg-Terminal-Analytics-Project)
 
+## Contribution City
+
+[![Isometric contribution calendar: one building for each of 33 reported GitHub contributions across 3 active dates.](contribution-city.svg)](contribution-city.svg)
+
+A snapshot of the public calendar, **December 7, 2025 to December 12, 2026**. Each date has a plot; each listed contribution has a building. The street-level view magnifies the most recent active dates. Empty plots represent zero reported contributions, not missing data.
+
+[Daily counts](contribution-days.csv) · [GitHub’s native calendar](https://github.com/rpate2000#contribution-graph) · [How the city is made](City-Notes.md)
+
 ## Skills in the work
 
 - **Payments and capital markets:** SWIFT MT/MX and ISO 20022, payment investigations, cash breaks, settlement fails, corporate actions and controls.

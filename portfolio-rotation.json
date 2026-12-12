@@ -1,0 +1,283 @@
+{
+  "schema": 1,
+  "timezone": "Asia/Kolkata",
+  "anchor": "2026-12-13",
+  "sequence": [
+    "record-date-forensics",
+    "interval-capacity-studio",
+    "retail-metric-contract-gate",
+    "mandate-drift-evidence-book",
+    "payment-acceptance-incident-lab",
+    "settlement-cutoff-lab",
+    "risk-lens-credit-analytics",
+    "fixed-income-workstation",
+    "swift-charge-transparency",
+    "mx-field-lineage",
+    "payment-reconciliation-lab",
+    "kyc-onboarding-control-tower"
+  ],
+  "days": {
+    "2026-12-13": [
+      "record-date-forensics",
+      "interval-capacity-studio"
+    ],
+    "2026-12-14": [
+      "retail-metric-contract-gate",
+      "mandate-drift-evidence-book"
+    ]
+  },
+  "projects": {
+    "record-date-forensics": {
+      "title": "Record Date Forensics",
+      "label": "CORPORATE ACTIONS / ENTITLEMENTS",
+      "description": "Follow a late record-date correction and compare original and restated allocations. A small net adjustment hides a much larger amount of gross corrections.",
+      "tags": [
+        "Python",
+        "SQLite",
+        "Corporate actions"
+      ],
+      "metrics": [
+        [
+          "315,484",
+          "Synthetic position versions"
+        ],
+        [
+          "$4,100.14",
+          "Gross adjustments in the featured case"
+        ]
+      ],
+      "demo": "https://rpate2000.github.io/record-date-forensics/"
+    },
+    "interval-capacity-studio": {
+      "title": "Interval Capacity Studio",
+      "label": "WORKFORCE ANALYTICS / FORECASTING",
+      "description": "Compare time-split demand forecasts and drill into half-hour staffing gaps. Lower forecast error alone does not guarantee better coverage.",
+      "tags": [
+        "Python",
+        "SQL",
+        "Workforce planning"
+      ],
+      "metrics": [
+        [
+          "387,072",
+          "Synthetic observations"
+        ],
+        [
+          "27.5% → 20.6%",
+          "Holdout forecast error (WAPE)"
+        ]
+      ],
+      "demo": "https://rpate2000.github.io/interval-capacity-studio/"
+    },
+    "retail-metric-contract-gate": {
+      "title": "Retail Metric Contract Gate",
+      "label": "DATA GOVERNANCE / RELEASE UAT",
+      "description": "Review a candidate retail KPI against the approved definition. Inspect how duplicate joins, late evidence and changes in scope distort the result.",
+      "tags": [
+        "SQLite",
+        "KPI governance",
+        "UAT"
+      ],
+      "metrics": [
+        [
+          "515,582",
+          "Synthetic input records"
+        ],
+        [
+          "+4.79 pp",
+          "False gain in candidate KPI"
+        ]
+      ],
+      "demo": "https://rpate2000.github.io/retail-metric-contract-gate/"
+    },
+    "mandate-drift-evidence-book": {
+      "title": "Mandate Drift Evidence Book",
+      "label": "PORTFOLIO CONTROLS / CONCENTRATION",
+      "description": "Trace a concentration alert through fund look-through and dated client rules. Separate a market move from a trade or a rule change.",
+      "tags": [
+        "Python",
+        "SQL",
+        "Exposure controls"
+      ],
+      "metrics": [
+        [
+          "276,480",
+          "Synthetic position snapshots"
+        ],
+        [
+          "72",
+          "New alerts classified"
+        ]
+      ],
+      "demo": "https://rpate2000.github.io/mandate-drift-evidence-book/"
+    },
+    "payment-acceptance-incident-lab": {
+      "title": "Payment Acceptance Incident Lab",
+      "label": "CARD PAYMENTS / INCIDENT DIAGNOSIS",
+      "description": "Compare saved-card and other checkout routes to isolate a simulated increase in first-attempt failures.",
+      "tags": [
+        "SQL",
+        "Excel",
+        "Incident analysis"
+      ],
+      "metrics": [
+        [
+          "7,193",
+          "Synthetic checkout intents"
+        ],
+        [
+          "4.3% → 33.0%",
+          "Saved-card failure rate"
+        ]
+      ],
+      "demo": "https://rpate2000.github.io/payment-acceptance-incident-lab/"
+    },
+    "settlement-cutoff-lab": {
+      "title": "Settlement Cutoff Lab",
+      "label": "SECURITIES OPERATIONS / DECISION SIMULATION",
+      "description": "Replay a missed-cutoff incident and compare how adding staff or opening cash changes the simulated outcome.",
+      "tags": [
+        "Python",
+        "SQL",
+        "Power BI data model"
+      ],
+      "metrics": [
+        [
+          "56 → 44",
+          "Median misses with one more analyst"
+        ],
+        [
+          "₹40 lakh",
+          "Opening cash held constant"
+        ]
+      ],
+      "demo": "https://rpate2000.github.io/settlement-cutoff-lab/"
+    },
+    "risk-lens-credit-analytics": {
+      "title": "Risk Lens: Credit Early Warning",
+      "label": "CREDIT OPERATIONS / MODEL BACKTESTING",
+      "description": "Compare delinquency review policies at the same monthly review capacity and inspect their exposure trade-offs.",
+      "tags": [
+        "Python",
+        "SQL",
+        "Model validation"
+      ],
+      "metrics": [
+        [
+          "32,400",
+          "Synthetic account snapshots"
+        ],
+        [
+          "122 → 159",
+          "Delinquencies identified at fixed capacity"
+        ]
+      ],
+      "demo": "https://rpate2000.github.io/risk-lens-credit-analytics/"
+    },
+    "fixed-income-workstation": {
+      "title": "Index Constitution Lab",
+      "label": "FIXED INCOME / INDEX GOVERNANCE",
+      "description": "Reproduce monthly index decisions using eligibility, data quality and sector caps. Inspect why each instrument was selected or rejected.",
+      "tags": [
+        "Python",
+        "SQL",
+        "Fixed income"
+      ],
+      "metrics": [
+        [
+          "1.5 million",
+          "Synthetic marks"
+        ],
+        [
+          "69",
+          "Monthly reviews"
+        ]
+      ],
+      "demo": "https://rpate2000.github.io/fixed-income-workstation/"
+    },
+    "swift-charge-transparency": {
+      "title": "SWIFT Charge Transparency Studio",
+      "label": "CROSS-BORDER PAYMENTS / CHARGE INVESTIGATION",
+      "description": "Trace an unexplained credit shortfall and distinguish supported fees from amounts that still require evidence.",
+      "tags": [
+        "SWIFT",
+        "SQL",
+        "Payment investigations"
+      ],
+      "metrics": [
+        [
+          "USD 9",
+          "Evidenced in the featured case"
+        ],
+        [
+          "USD 6",
+          "Amount still unattributed"
+        ]
+      ],
+      "demo": "https://rpate2000.github.io/swift-charge-transparency/"
+    },
+    "mx-field-lineage": {
+      "title": "ISO 20022 MX Field Lineage Workbench",
+      "label": "PAYMENT MESSAGING / MIGRATION ASSURANCE",
+      "description": "Compare legacy and MX field lineage to show which changes pass, require review or block release.",
+      "tags": [
+        "ISO 20022",
+        "XML",
+        "Migration UAT"
+      ],
+      "metrics": [
+        [
+          "Field-level",
+          "Source-to-target evidence"
+        ],
+        [
+          "Pass / hold / block",
+          "Review decisions"
+        ]
+      ],
+      "demo": "https://rpate2000.github.io/mx-field-lineage/"
+    },
+    "payment-reconciliation-lab": {
+      "title": "Payment Reconciliation Lab",
+      "label": "PAYMENTS OPERATIONS / RECONCILIATION",
+      "description": "Match expected payments to bank statement entries and trace a cash break without assuming the cause.",
+      "tags": [
+        "Python",
+        "SQLite",
+        "Reconciliation"
+      ],
+      "metrics": [
+        [
+          "2,400",
+          "Synthetic payments"
+        ],
+        [
+          "217",
+          "Unique investigations"
+        ]
+      ],
+      "demo": "https://rpate2000.github.io/payment-reconciliation-lab/"
+    },
+    "kyc-onboarding-control-tower": {
+      "title": "KYC Onboarding Control Tower",
+      "label": "ONBOARDING OPERATIONS / SLA ANALYTICS",
+      "description": "Prioritize overdue onboarding cases at a reporting cutoff and test a shorter wait for documentation.",
+      "tags": [
+        "Python",
+        "SQLite",
+        "KYC analytics"
+      ],
+      "metrics": [
+        [
+          "1,660",
+          "Synthetic cases"
+        ],
+        [
+          "105",
+          "Open cases"
+        ]
+      ],
+      "demo": "https://kyc-onboarding-control-tower-rp.guidingporcupine32.chatgpt.site/"
+    }
+  }
+}

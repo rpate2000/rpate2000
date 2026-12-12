@@ -12,6 +12,8 @@ I investigate payment and settlement exceptions, build controls that can be chec
 
 [**Evidence ↓**](#evidence-at-a-glance) · [Skills](#skills-at-a-glance) · [Play the Arcade](#01--play-the-operations-arcade) · [Browse the workbenches](#02--open-a-workbench)
 
+> [**Full project catalogue →**](./PROJECTS.md) · Case studies by business decision, with live demos and source.
+
 > **Start here:** [Read the evidence](#evidence-at-a-glance) to see the results, [browse the workbenches](#02--open-a-workbench) for the methods, or [play a case](#01--play-the-operations-arcade) to make the call yourself.
 
 ## Evidence at a glance

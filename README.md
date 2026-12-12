@@ -10,7 +10,15 @@ I investigate payment and settlement exceptions, build controls that can be chec
 
 [Portfolio](https://rydham-patel-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rydham-patel92/) · [Email](mailto:rydhampatel92@gmail.com) · [GitHub activity](https://github.com/rpate2000#contribution-graph)
 
-[**Skills at a glance ↓**](#skills-at-a-glance) · [Play the Arcade](#01--play-the-operations-arcade) · [Browse the workbenches](#02--open-a-workbench)
+[**Evidence ↓**](#evidence-at-a-glance) · [Skills](#skills-at-a-glance) · [Play the Arcade](#01--play-the-operations-arcade) · [Browse the workbenches](#02--open-a-workbench)
+
+## Evidence at a glance
+
+![Evidence board: checkout failure 4.3% to 33.0%; median settlement misses 56 to 44; credit cases flagged 122 to 159.](./evidence-board.svg)
+
+- [**Checkout incident**](https://rpate2000.github.io/payment-acceptance-incident-lab/): saved-card first-attempt failures rose from **4.3% to 33.0%** during the simulated incident. Compare routes and inspect the recovery checks.
+- [**Settlement cutoff**](https://rpate2000.github.io/settlement-cutoff-lab/): in the combined-disruption scenario, adding one analyst reduced median missed settlements from **56 to 44** at the same opening cash.
+- [**Credit review**](https://rpate2000.github.io/risk-lens-credit-analytics/): a blended review policy flagged **159 instead of 122** eventual delinquencies with the same **360** review slots in the synthetic holdout.
 
 ## Skills at a glance
 
@@ -139,7 +147,27 @@ Two scored three-round games: reconcile a payment trail or catch mistakes in a d
 
 [Back to skills ↑](#skills-at-a-glance)
 
-## 04 / Repository activity
+## 04 / Notes from the desk
+
+<details>
+<summary><strong>A status message is not a cash posting.</strong></summary>
+
+A return advice tells you where to look. The matching statement entry tells you whether the funds posted. [Try the payment trace](https://rpate2000.github.io/rpate2000/).
+</details>
+
+<details>
+<summary><strong>A dashboard can be accurate and still answer the wrong question.</strong></summary>
+
+Retries belong in an attempt-level metric, not the denominator of a first-attempt measure. [Try Metric Detective](https://rpate2000.github.io/rpate2000/#metric).
+</details>
+
+<details>
+<summary><strong>Show the evidence before recommending a policy.</strong></summary>
+
+Compare queue rules on the same set of simulated days before attributing improvement to more staff or more cash. [Open the settlement simulator](https://rpate2000.github.io/settlement-cutoff-lab/).
+</details>
+
+## 05 / Repository activity
 
 These badges show the latest commit dates for three public projects. GitHub’s own calendar below is the source for contribution totals.
 

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="246" viewBox="0 0 1056 246" role="img" aria-labelledby="t d">
+<title id="t">Evidence board: checkout incident, settlement cutoff and credit review</title>
+<desc id="d">Three synthetic comparisons: 4.3% to 33.0% checkout failure, 56 to 44 median missed settlements, and 122 to 159 eventual delinquencies flagged.</desc>
+<defs>
+<pattern id="rules" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#54817b" stroke-opacity=".16"/></pattern>
+<linearGradient id="mat"><stop stop-color="#071d20"/><stop offset="1" stop-color="#123238"/></linearGradient>
+</defs>
+<style>.bar{transform-origin:left;transform-box:fill-box;animation:rise .9s ease-out both}.b{animation-delay:.18s}.c{animation-delay:.36s}@keyframes rise{from{transform:scaleX(.05);opacity:.45}}@media(prefers-reduced-motion:reduce){.bar{animation:none}}</style>
+<rect x="1" y="1" width="1054" height="244" rx="18" fill="url(#mat)" stroke="#355d61"/>
+<rect x="1" y="1" width="1054" height="244" rx="18" fill="url(#rules)"/>
+<g font-family="ui-monospace,DejaVu Sans Mono,monospace" font-size="15" letter-spacing="2" fill="#c1ded8">
+<text x="27" y="35">RP / EVIDENCE BOARD</text><text x="1030" y="35" text-anchor="end">SIMULATED RESULTS</text>
+</g>
+<g fill="#10272c" stroke="#3d6265">
+<rect x="26" y="58" width="324" height="162" rx="12"/><rect x="366" y="58" width="324" height="162" rx="12"/><rect x="706" y="58" width="324" height="162" rx="12"/>
+</g>
+<g font-family="Arial,sans-serif" font-weight="700" font-size="16" fill="#d4ece7">
+<text x="47" y="90">01 / CHECKOUT INCIDENT</text><text x="387" y="90">02 / SETTLEMENT CUTOFF</text><text x="727" y="90">03 / CREDIT REVIEW</text>
+</g>
+<g font-family="Arial,sans-serif" font-weight="700" font-size="39" fill="#fff">
+<text x="47" y="138">4.3% → 33.0%</text><text x="387" y="138">56 → 44</text><text x="727" y="138">122 → 159</text>
+</g>
+<g fill="#41666a"><rect x="47" y="156" width="279" height="5" rx="2.5"/><rect x="387" y="156" width="279" height="5" rx="2.5"/><rect x="727" y="156" width="279" height="5" rx="2.5"/></g>
+<g><rect class="bar a" x="47" y="156" width="279" height="5" rx="2.5" fill="#f5b4a2"/><rect class="bar b" x="387" y="156" width="219" height="5" rx="2.5" fill="#eed0a0"/><rect class="bar c" x="727" y="156" width="279" height="5" rx="2.5" fill="#92e2c8"/></g>
+<g font-family="Arial,sans-serif" font-size="15" fill="#c8e1dd"><text x="47" y="194">Saved-card first-attempt failure</text><text x="387" y="194">Median misses with one more analyst</text><text x="727" y="194">Cases flagged with the same review slots</text></g>
+</svg>

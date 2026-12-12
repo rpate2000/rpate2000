@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 298" role="img" aria-labelledby="title desc">
+<title id="title">Rydham Patel / Operations Terminal</title>
+<desc id="desc">An operations terminal with a three-step trace: observe, reconcile, and explain.</desc>
+<defs>
+<linearGradient id="bg"><stop stop-color="#0b1818"/><stop offset="1" stop-color="#102723"/></linearGradient>
+<linearGradient id="trace"><stop stop-color="#4b837b"/><stop offset="1" stop-color="#9ef0cc"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#507870" stroke-opacity=".25"/></pattern>
+</defs>
+<style>
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.signal{stroke-dasharray:1;stroke-dashoffset:0;animation:arrive 1.8s ease-out both}
+@keyframes arrive{0%{stroke-dashoffset:1}100%{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.signal{animation:none}}
+</style>
+<rect x="1" y="1" width="1078" height="296" rx="20" fill="url(#bg)" stroke="#31564b" stroke-width="2"/>
+<path d="M1 53H1079" stroke="#31564b"/>
+<circle cx="31" cy="27" r="5" fill="#daab77"/><circle cx="49" cy="27" r="5" fill="#678879"/><circle cx="67" cy="27" r="5" fill="#98d6bc"/>
+<text class="mono" x="91" y="33" font-size="16" fill="#b4d6cc" letter-spacing="2">RP / OPERATIONS TERMINAL</text>
+<text class="mono" x="1035" y="33" font-size="14" fill="#9ef0cc" text-anchor="end">MODE: PORTFOLIO</text>
+<text class="mono" x="38" y="110" font-size="16" letter-spacing="3" fill="#9ef0cc">$ OPEN CASEBOOK</text>
+<text x="36" y="168" font-size="48" font-family="system-ui,sans-serif" fill="#f0fff8" font-weight="650">Follow the money.</text>
+<text x="36" y="222" font-size="48" font-family="system-ui,sans-serif" fill="#f0fff8" font-weight="650">Show the evidence.</text>
+<text class="mono" x="38" y="262" font-size="17" fill="#afd0c5">PAYMENTS / CAPITAL MARKETS / ANALYTICS</text>
+<rect x="621" y="82" width="424" height="185" rx="10" fill="url(#grid)" stroke="#31564b"/>
+<path class="signal" pathLength="1" d="M651 213H684L723 178H777L827 142H889L942 111H1014" stroke="url(#trace)" stroke-width="4" fill="none"/>
+<g fill="#14241d" stroke="#9ef0cc" stroke-width="2"><circle cx="723" cy="178" r="6"/><circle cx="827" cy="142" r="6"/><circle cx="942" cy="111" r="6"/></g>
+<g class="mono" font-size="14" fill="#d8efe5"><text x="659" y="237">01 OBSERVE</text><text x="791" y="203">02 RECONCILE</text><text x="917" y="164">03 EXPLAIN</text></g>
+</svg>

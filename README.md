@@ -1,49 +1,79 @@
-![Banking operations research: two payment records converge into a verified match.](ledger-trace.svg)
+<picture>
+  <img src="./operations-terminal.svg" alt="Rydham Patel’s Operations Terminal: follow the money, trace the exception, and show the evidence." width="100%">
+</picture>
 
 # Rydham Patel
 
 **Operations Analyst · Payments, Capital Markets & Business Intelligence**
 
-Investigate payment and settlement exceptions, build controls that can be checked, and turn operational data into decisions people can act on. Current work covers client onboarding, KYC and reporting automation. Prior work at BMO Capital Markets covered SWIFT payments, nostro/vostro reconciliation and securities settlement. BI and business analysis experience includes KPI reporting, process improvement and UAT.
+I investigate payment and settlement exceptions, build controls that can be checked, and turn operational data into decisions teams can act on. My work spans SWIFT payments, nostro/vostro reconciliation, securities settlement, KYC, reporting automation and UAT.
 
-[Portfolio](https://rydham-patel-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rydham-patel92/) · [Email](mailto:rydhampatel92@gmail.com)
+[Portfolio](https://rydham-patel-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rydham-patel92/) · [Email](mailto:rydhampatel92@gmail.com) · [GitHub activity](https://github.com/rpate2000#contribution-graph)
 
-## Start with a decision
+## 01 / Run a case
 
-### 01 / Diagnose a checkout incident
-**Payment Acceptance Incident Lab** · Compare three checkout paths, measure customer impact, and check whether a rollback actually restored service. Track 7,193 synthetic payment intents through first attempts and retries.
+**A cross-border payment was instructed for USD 4,000. The beneficiary received USD 3,985.** The available records explain USD 9 in deductions. Another USD 6 is not attributed to any party.
 
-[Live investigation](https://rpate2000.github.io/payment-acceptance-incident-lab/) · [Source, Excel controls & UAT](https://github.com/rpate2000/payment-acceptance-incident-lab)
+<details>
+<summary><strong>A · Treat the fee instruction as proof of the full deduction</strong></summary>
 
-### 02 / Protect the settlement cutoff
-**Settlement Cutoff Lab** · Test whether another analyst, more opening cash, or a different queue rule prevents more missed deadlines. Replay a settlement day and audit the cash balance.
+**Not enough evidence.** The fee instruction describes who is intended to bear certain charges. It does not prove which charges were applied, by whom, or when.
+</details>
 
-[Live simulator](https://rpate2000.github.io/settlement-cutoff-lab/) · [Source, workbook & decision memo](https://github.com/rpate2000/settlement-cutoff-lab)
+<details>
+<summary><strong>B · Close the case after recording the USD 9</strong></summary>
 
-### 03 / Explain a cash break
-**Payment Reconciliation Lab** · Match payment-ledger records to bank credits, then investigate exceptions instead of treating every unmatched item as a loss. Search `PAY-00002` for a short-credit example.
+**Premature closure.** The beneficiary received USD 15 less than the sent amount. Recording USD 9 leaves a USD 6 difference that the available records do not explain.
+</details>
 
-[Live reconciliation desk](https://rpate2000.github.io/payment-reconciliation-lab/) · [SQL, Python & audit data](https://github.com/rpate2000/payment-reconciliation-lab)
+<details>
+<summary><strong>C · Document the USD 9 and investigate the remaining USD 6</strong></summary>
 
-### 04 / Triage KYC onboarding
-**KYC Onboarding Control Tower** · Separate document gaps from cases approaching a service deadline, and see what changes the escalation queue.
+**Best next step.** Record the evidenced deductions separately from the unexplained remainder. Request transaction-linked records to establish who made the remaining deduction before assigning responsibility. [Open case CT-077 in the SWIFT Charge Transparency Studio](https://rpate2000.github.io/swift-charge-transparency/).
+</details>
 
-[Live control tower](https://kyc-onboarding-control-tower-rp.guidingporcupine32.chatgpt.site/) · [Source & methodology](https://github.com/rpate2000/kyc-onboarding-control-tower)
+## 02 / Open a workbench
 
-### 05 / Prioritize fixed-capacity credit reviews
-**Risk Lens** · Compare review policies under the same budget. Inspect the trade-off between flagging more accounts that later go delinquent and concentrating on higher modeled exposure.
+| Decision to make | Live workbench | Implementation |
+| :--- | :--- | :--- |
+| Which cross-border charges are evidenced? | [SWIFT Charge Transparency](https://rpate2000.github.io/swift-charge-transparency/) | [Python and SQL charge audit](https://github.com/rpate2000/swift-charge-transparency) |
+| Did payment data survive the format conversion? | [ISO 20022 MX Field Lineage](https://rpate2000.github.io/mx-field-lineage/) | [Field mappings, XML excerpts and tests](https://github.com/rpate2000/mx-field-lineage) |
+| Did a checkout rollback restore service? | [Payment Acceptance Incident](https://rpate2000.github.io/payment-acceptance-incident-lab/) | [SQL, Excel controls and UAT](https://github.com/rpate2000/payment-acceptance-incident-lab) |
+| What should the desk fix before cutoff? | [Settlement Cutoff](https://rpate2000.github.io/settlement-cutoff-lab/) | [Replay model, workbook and memo](https://github.com/rpate2000/settlement-cutoff-lab) |
+| Can we prove why a bond joined the index? | [Index Constitution](https://rpate2000.github.io/fixed-income-workstation/) | [1.5M synthetic marks and 69,000 eligibility decisions](https://github.com/rpate2000/fixed-income-workstation) |
+| Why is a bank credit short? | [Payment Reconciliation](https://rpate2000.github.io/payment-reconciliation-lab/) | [SQL, Python and audit data](https://github.com/rpate2000/payment-reconciliation-lab) |
+| Which KYC cases need escalation? | [KYC Onboarding Control Tower](https://kyc-onboarding-control-tower-rp.guidingporcupine32.chatgpt.site/) | [Control logic and methodology](https://github.com/rpate2000/kyc-onboarding-control-tower) |
+| Which accounts should we review with limited capacity? | [Risk Lens](https://rpate2000.github.io/risk-lens-credit-analytics/) | [Backtest, calibration and policy trade-offs](https://github.com/rpate2000/risk-lens-credit-analytics) |
 
-[Live policy brief](https://rpate2000.github.io/risk-lens-credit-analytics/) · [Source & model evaluation](https://github.com/rpate2000/risk-lens-credit-analytics)
+<details>
+<summary><strong>Open the Power BI practice project</strong></summary>
 
-### 06 / Model a financial reporting dashboard
-**Market & Portfolio Analytics** · A Bloomberg Terminal–inspired practice project for market trends, portfolio P&L, sector exposure and macro data. Includes SQL, DAX and Power BI build guidance; it is not a Bloomberg integration.
+[Market & Portfolio Analytics](https://github.com/rpate2000/Bloomberg-Terminal-Analytics-Project) covers market trends, portfolio P&L, sector exposure and macro data. It includes SQL, DAX and Power BI build guidance. It is not a Bloomberg integration.
+</details>
 
-[Project files](https://github.com/rpate2000/Bloomberg-Terminal-Analytics-Project)
+*The workbenches use synthetic data. Their results are portfolio demonstrations, not employer results or live recommendations.*
 
-## Skills in the work
+## 03 / Read the career log
 
-- **Payments and capital markets:** SWIFT MT/MX and ISO 20022, payment investigations, cash breaks, settlement fails, corporate actions and controls.
-- **Analytics and reporting:** SQL and Python case-study pipelines; Excel, VBA and Power Query for reconciliation or reporting; Power BI and Tableau for KPI reporting and analysis.
-- **Business analysis:** requirements, issue triage, SOPs, controls, UAT and evidence-based stakeholder handoffs.
+```text
+*  2026–present  SB Srivastava Brothers   KYC, portfolio controls & reporting
+*  2024–2025     BMO Capital Markets     SWIFT, settlements & reconciliation
+*  2023–2024     Concentrix / OnStar      BI dashboards & workforce analytics
+*  2022–2023     Walmart Canada          Business analysis, UAT & reporting
+```
 
-> The case studies use synthetic data. Their results are portfolio demonstrations, not employer results or live recommendations.
+<details>
+<summary><strong>Inspect the toolkit</strong></summary>
+
+- **Payments and capital markets:** SWIFT MT/MX, ISO 20022, cash breaks, settlement fails, corporate actions, CDS and DTC.
+- **Analytics and automation:** Excel, VBA, Power Query, Power BI and Tableau. SQL and Python are used in the case-study pipelines.
+- **Business analysis:** Requirements, evidence gathering, issue triage, SOPs, controls, UAT and stakeholder handoffs.
+</details>
+
+## 04 / Repository activity
+
+These badges show the latest commit dates for three public projects. GitHub’s own calendar below is the source for contribution totals.
+
+[![SWIFT Charge Transparency last commit](https://img.shields.io/github/last-commit/rpate2000/swift-charge-transparency?label=SWIFT%20studio&color=126b59)](https://github.com/rpate2000/swift-charge-transparency/commits/main/)
+[![MX Field Lineage last commit](https://img.shields.io/github/last-commit/rpate2000/mx-field-lineage?label=MX%20lineage&color=126b59)](https://github.com/rpate2000/mx-field-lineage/commits/main/)
+[![Fixed Income Workstation last commit](https://img.shields.io/github/last-commit/rpate2000/fixed-income-workstation?label=Index%20lab&color=126b59)](https://github.com/rpate2000/fixed-income-workstation/commits/main/)

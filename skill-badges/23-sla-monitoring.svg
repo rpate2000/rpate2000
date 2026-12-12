@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="42" viewBox="0 0 168 42" role="img" aria-labelledby="title">
+<title id="title">SLA Monitoring</title>
+<defs><linearGradient id="face" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#9c753e"/><stop offset=".53" stop-color="#704819"/><stop offset="1" stop-color="#704819"/></linearGradient></defs>
+<rect x="2" y="8" width="164" height="32" rx="10" fill="#0a1522" opacity=".15"/>
+<rect x="1" y="6" width="165" height="32" rx="10" fill="#482b0c"/>
+<rect x="1" y="2" width="165" height="30" rx="9" fill="url(#face)" stroke="#482b0c"/>
+<rect x="2.5" y="3.5" width="162" height="27" rx="7.5" fill="none" stroke="#ffffff" stroke-opacity=".20"/>
+<path d="M10 4.5H157" stroke="#f5d89a" stroke-opacity=".63" stroke-linecap="round"/>
+<path d="M14 16.5l3.5-3.5 3.5 3.5-3.5 3.5z" fill="#f5d89a"/>
+<text x="28" y="17.5" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" stroke="#000" stroke-opacity=".3" stroke-width="1" paint-order="stroke">SLA Monitoring</text>
+<path d="M149 20l5-6m-4 0h4v4" fill="none" stroke="#f5d89a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

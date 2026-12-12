@@ -4,6 +4,7 @@ Public case studies with reproducible synthetic data. This catalogue is separate
 
 | Case study | What it demonstrates | Open |
 | --- | --- | --- |
+| Sales Dashboard Analysis: Margin Desk | Audit growth, retained margin, and late refunds with a reconciled driver bridge. | [Margin Desk demo](https://sales-margin-desk-rp.guidingporcupine32.chatgpt.site/) · [Code](https://github.com/rpate2000/Sales-Dashboard-Analysis) |
 | Macro Release Tape | Matched-window event study with point-in-time release vintages, tick-level data and independent SQL checks. | [Demo](https://rpate2000.github.io/Bloomberg-Terminal-Analytics-Project/) · [Code](https://github.com/rpate2000/Bloomberg-Terminal-Analytics-Project) |
 | Service Cost-to-Serve · Power BI | Native report pages, Power Query, DAX and cost-variance decomposition. | [Case brief](https://rpate2000.github.io/service-cost-to-serve-powerbi/) · [Editable project and source](https://github.com/rpate2000/service-cost-to-serve-powerbi) |
 | Record Date Forensics | Follow a late record-date correction and compare original and restated allocations. A small net adjustment hides a much larger amount of gross corrections. | [Demo](https://rpate2000.github.io/record-date-forensics/) · [Code](https://github.com/rpate2000/record-date-forensics) |

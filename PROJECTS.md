@@ -4,6 +4,10 @@ Public case studies with reproducible synthetic data. This catalogue is separate
 
 | Case study | What it demonstrates | Open |
 | --- | --- | --- |
+| Settlement Instruction Release Register | Audit effective-dated instructions, independence and approval evidence before release. | [Demo](https://rpate2000.github.io/ssi-release-register/) · [Code](https://github.com/rpate2000/ssi-release-register) |
+| Dispute Evidence Desk | Separate evidence-ready disputes from documented review workload; confirm the queue in SQLite. | [Demo](https://rpate2000.github.io/dispute-evidence-desk/) · [Code](https://github.com/rpate2000/dispute-evidence-desk) |
+| Retail Transfer Map | Compare dispatch policies under stock-cover, pack-size, timing and freight constraints. | [Demo](https://rpate2000.github.io/retail-transfer-map/) · [Code](https://github.com/rpate2000/retail-transfer-map) |
+| FX Price Provenance | Rebuild a fictional reference quote as of a chosen second from independent feeds. | [Demo](https://rpate2000.github.io/fx-price-provenance/) · [Code](https://github.com/rpate2000/fx-price-provenance) |
 | Sales Dashboard Analysis: Margin Desk | Audit growth and retained margin, then model refund, rebate, and selling-fee assumptions. | [Margin Desk demo](https://sales-margin-desk-rp.guidingporcupine32.chatgpt.site/) · [Code](https://github.com/rpate2000/Sales-Dashboard-Analysis) |
 | Macro Release Tape | Matched-window event study with point-in-time release vintages, tick-level data and independent SQL checks. | [Demo](https://rpate2000.github.io/Bloomberg-Terminal-Analytics-Project/) · [Code](https://github.com/rpate2000/Bloomberg-Terminal-Analytics-Project) |
 | Service Cost-to-Serve · Power BI | Compare repeat-contact labor scenarios in the browser; native Power BI report and source included. | [Interactive browser demo](https://rpate2000.github.io/service-cost-to-serve-powerbi/) · [Editable project and source](https://github.com/rpate2000/service-cost-to-serve-powerbi) |

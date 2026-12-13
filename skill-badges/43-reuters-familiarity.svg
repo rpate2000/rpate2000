@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="205" height="42" viewBox="0 0 205 42" role="img" aria-labelledby="title">
-<title id="title">Reuters · Familiarity</title>
-<defs><linearGradient id="face" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#667d98"/><stop offset=".53" stop-color="#40546d"/><stop offset="1" stop-color="#40546d"/></linearGradient></defs>
-<rect x="2" y="8" width="201" height="32" rx="10" fill="#0a1522" opacity=".15"/>
-<rect x="1" y="6" width="202" height="32" rx="10" fill="#27384c"/>
-<rect x="1" y="2" width="202" height="30" rx="9" fill="url(#face)" stroke="#27384c"/>
-<rect x="2.5" y="3.5" width="199" height="27" rx="7.5" fill="none" stroke="#ffffff" stroke-opacity=".20"/>
-<path d="M10 4.5H194" stroke="#c1d9f1" stroke-opacity=".63" stroke-linecap="round"/>
-<path d="M14 16.5l3.5-3.5 3.5 3.5-3.5 3.5z" fill="#c1d9f1"/>
-<text x="28" y="17.5" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" stroke="#000" stroke-opacity=".3" stroke-width="1" paint-order="stroke">Reuters · Familiarity</text>
-<path d="M186 20l5-6m-4 0h4v4" fill="none" stroke="#c1d9f1" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="225" height="42" viewBox="0 0 225 42" role="img" aria-labelledby="t"><title id="t">Reuters · Familiarity</title><defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#5d4b7a"/><stop offset="1" stop-color="#382950"/></linearGradient></defs><rect x="3" y="9" width="219" height="30" rx="8" fill="#382950"/><rect x="2" y="2" width="219" height="32" rx="8" fill="url(#g)" stroke="#d8c8ff" stroke-opacity=".73"/><path d="M8 10v16M207 20l5-5m-4 0h4v4" stroke="#d8c8ff" stroke-width="1.6" stroke-linecap="round" fill="none"/><text x="17" y="22.5" fill="#fffef7" font-family="Arial,sans-serif" font-size="13" font-weight="700">Reuters · Familiarity</text></svg>

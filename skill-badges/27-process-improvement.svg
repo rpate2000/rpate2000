@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="215" height="42" viewBox="0 0 215 42" role="img" aria-labelledby="title">
-<title id="title">Process Improvement</title>
-<defs><linearGradient id="face" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#895fa6"/><stop offset=".53" stop-color="#5a3675"/><stop offset="1" stop-color="#5a3675"/></linearGradient></defs>
-<rect x="2" y="8" width="211" height="32" rx="10" fill="#0a1522" opacity=".15"/>
-<rect x="1" y="6" width="212" height="32" rx="10" fill="#3b2052"/>
-<rect x="1" y="2" width="212" height="30" rx="9" fill="url(#face)" stroke="#3b2052"/>
-<rect x="2.5" y="3.5" width="209" height="27" rx="7.5" fill="none" stroke="#ffffff" stroke-opacity=".20"/>
-<path d="M10 4.5H204" stroke="#e6c2ff" stroke-opacity=".63" stroke-linecap="round"/>
-<path d="M14 16.5l3.5-3.5 3.5 3.5-3.5 3.5z" fill="#e6c2ff"/>
-<text x="28" y="17.5" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" stroke="#000" stroke-opacity=".3" stroke-width="1" paint-order="stroke">Process Improvement</text>
-<path d="M196 20l5-6m-4 0h4v4" fill="none" stroke="#e6c2ff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="42" viewBox="0 0 208 42" role="img" aria-labelledby="t"><title id="t">Process Improvement</title><defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#465782"/><stop offset="1" stop-color="#263656"/></linearGradient></defs><rect x="3" y="9" width="202" height="30" rx="8" fill="#263656"/><rect x="2" y="2" width="202" height="32" rx="8" fill="url(#g)" stroke="#c7d5ff" stroke-opacity=".73"/><path d="M8 10v16M190 20l5-5m-4 0h4v4" stroke="#c7d5ff" stroke-width="1.6" stroke-linecap="round" fill="none"/><text x="17" y="22.5" fill="#fffef7" font-family="Arial,sans-serif" font-size="13" font-weight="700">Process Improvement</text></svg>

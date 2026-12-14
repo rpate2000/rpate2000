@@ -1,9 +1,13 @@
 # Project catalogue
 
-Public case studies with reproducible synthetic data. This catalogue is separate from the two case studies featured daily on the [portfolio](https://rydham-patel-portfolio.vercel.app/#work).
+Public case studies with reproducible synthetic data. This catalogue is separate from the selected work on the [portfolio](https://rydham-patel-portfolio.vercel.app/#work).
 
 | Case study | What it demonstrates | Open |
 | --- | --- | --- |
+| Statement Close Calendar | Use SQL to flag missing files, conflicting versions, and broken balance chains before close. | [Demo](https://rpate2000.github.io/statement-close-calendar/?release=dec15) · [Code](https://github.com/rpate2000/statement-close-calendar) |
+| Right of Reply | Replay voluntary rights elections and compare who receives scarce extra shares under two allocation rules. | [Demo](https://rpate2000.github.io/rights-election-apportionment/?release=dec15) · [Code](https://github.com/rpate2000/rights-election-apportionment) |
+| Coverage Weave | Stress-test workflow backup coverage and allocate limited cross-training seats. | [Demo](https://rpate2000.github.io/skill-coverage-weave/?release=dec15) · [Code](https://github.com/rpate2000/skill-coverage-weave) |
+| Retail Offer Incrementality Lab | Compare randomized store pairs and use a pre-period check to separate coupon redemption from incremental contribution. | [Demo](https://rpate2000.github.io/retail-offer-incrementality/?release=dec15) · [Code](https://github.com/rpate2000/retail-offer-incrementality) |
 | Settlement Instruction Release Register | Audit effective-dated instructions, independence and approval evidence before release. | [Demo](https://rpate2000.github.io/ssi-release-register/) · [Code](https://github.com/rpate2000/ssi-release-register) |
 | Dispute Evidence Desk | Separate evidence-ready disputes from documented review workload; confirm the queue in SQLite. | [Demo](https://rpate2000.github.io/dispute-evidence-desk/) · [Code](https://github.com/rpate2000/dispute-evidence-desk) |
 | Retail Transfer Map | Compare dispatch policies under stock-cover, pack-size, timing and freight constraints. | [Demo](https://rpate2000.github.io/retail-transfer-map/) · [Code](https://github.com/rpate2000/retail-transfer-map) |

@@ -4,6 +4,10 @@ Public case studies with reproducible synthetic data. This catalogue is separate
 
 | Case study | What it demonstrates | Open |
 | --- | --- | --- |
+| Merchant Fee Cliff | Compare merchant fee tiers and audit invoice results in SQLite. | [Demo](https://rydham-analytics-demos-dec16.vercel.app/merchant-fee-cliff/) · [Code](https://github.com/rpate2000/merchant-fee-cliff) |
+| Dividend Reclaim Queue | Compare filing queues under deadlines, evidence constraints, and staffing limits. | [Demo](https://rydham-analytics-demos-dec16.vercel.app/dividend-reclaim-queue/) · [Code](https://github.com/rpate2000/dividend-reclaim-queue) |
+| Stockout Blind Spot | Estimate censored demand with a reproducible backtest and Excel model. | [Demo](https://rydham-analytics-demos-dec16.vercel.app/stockout-blind-spot/) · [Code](https://github.com/rpate2000/stockout-blind-spot) |
+| Quality Calibration Bench | Measure reviewer disagreement and test scoring adjustments. | [Demo](https://rydham-analytics-demos-dec16.vercel.app/quality-calibration-bench/) · [Code](https://github.com/rpate2000/quality-calibration-bench) |
 | Statement Close Calendar | Use SQL to flag missing files, conflicting versions, and broken balance chains before close. | [Demo](https://rpate2000.github.io/statement-close-calendar/?release=dec15) · [Code](https://github.com/rpate2000/statement-close-calendar) |
 | Right of Reply | Replay voluntary rights elections and compare who receives scarce extra shares under two allocation rules. | [Demo](https://rpate2000.github.io/rights-election-apportionment/?release=dec15) · [Code](https://github.com/rpate2000/rights-election-apportionment) |
 | Coverage Weave | Stress-test workflow backup coverage and allocate limited cross-training seats. | [Demo](https://rpate2000.github.io/skill-coverage-weave/?release=dec15) · [Code](https://github.com/rpate2000/skill-coverage-weave) |

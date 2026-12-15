@@ -33,35 +33,42 @@ def render():
     c=Counter(tag for tags in projects.values() for tag in tags)
     pairs=sum(c.values())
     visible=[(heading,color,[(k,label) for k,label in group if c[k]]) for heading,color,group in GROUPS]
+    visible=[(heading,color,group) for heading,color,group in visible if group]
     nrows=sum(len(group) for _,_,group in visible)
-    footer=217+31*nrows
-    height=footer+78
-    alt=f'{total} projects and {pairs} skill mentions. '+'; '.join(f'{label}: {c[k]} of {total} projects ({c[k]/total:.1%}); {c[k]} of {pairs} skill mentions ({c[k]/pairs:.1%})' for _,_,group in visible for k,label in group)+'. Projects can appear under multiple skills.'
-    out=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 {height}" role="img" aria-labelledby="heading reading"><title id="heading">Skills in Projects</title><desc id="reading">{escape(alt)}</desc>',
-        f'<rect x="2" y="2" width="956" height="{height-4}" rx="22" fill="#111c2b" stroke="#2c4258" stroke-width="2"/>',
+    footer=143+46*nrows+42*len(visible)
+    height=footer+95
+    alt=(f'{total} public projects and {pairs} documented project-skill pairs. '
+         'Project coverage divides the per-skill project count by all projects. '
+         'Skill share divides that count by all project-skill pairs. Neither measures proficiency. '
+         + '; '.join(f'{label}: {c[k]} of {total} projects ({c[k]/total:.1%} coverage); '
+                     f'{c[k]} of {pairs} pairs ({c[k]/pairs:.1%} skill share)'
+                     for _,_,group in visible for k,label in group))
+    out=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 {height}" role="img" aria-labelledby="heading reading"><title id="heading">Skills in Projects</title><desc id="reading">{escape(alt)}</desc>',
+        f'<rect x="1" y="1" width="518" height="{height-2}" rx="18" fill="#101b2a" stroke="#304759" stroke-width="2"/>',
         '<g font-family="system-ui,Segoe UI,sans-serif">']
-    def txt(x,y,s,color='#edf5ff',size=21,weight=450,align='start'):
+    def txt(x,y,s,color='#eff5fa',size=17,weight=470,align='start'):
         out.append(f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}" font-weight="{weight}" text-anchor="{align}">{escape(s)}</text>')
-    txt(34,56,'SKILLS IN PROJECTS',size=31,weight=800)
-    txt(34,88,f'{total} public projects · evidence as of {asof}','#c2d5e9',22)
-    txt(926,52,f'{total:02}', '#67d6bf',32,800,'end')
-    txt(735,112,'PROJECT COVERAGE','#c2d5e9',14,750,'end')
-    txt(925,112,'SKILL SHARE','#c2d5e9',14,750,'end')
-    yy=130
+    txt(23,43,'Skills in Projects',size=32,weight=750)
+    txt(24,73,f'{total} public projects  /  {pairs} skill pairs','#caddf0',20,600)
+    txt(24,101,f'Evidence as of {asof}','#a6bed3',15)
+    txt(402,130,'Coverage','#caddf0',16,670,'end')
+    txt(495,130,'Skill share','#caddf0',16,670,'end')
+    yy=143
     for title,color,group in visible:
-        txt(34,yy,title,color,17,800)
-        yy+=32
+        out.append(f'<rect x="18" y="{yy}" width="484" height="32" rx="8" fill="#213448"/>')
+        txt(25,yy+22,title,color,14,800)
+        yy+=42
         for key,label in group:
-            txt(34,yy,label,size=20,weight=530)
-            out.append(f'<rect x="410" y="{yy-13}" width="215" height="10" rx="5" fill="#30445a"/>')
-            if c[key]:out.append(f'<rect x="410" y="{yy-13}" width="{215*c[key]/total:.3f}" height="10" rx="5" fill="{color}"/>')
-            txt(735,yy,f'{c[key]/total:.0%}  ·  {c[key]}/{total}',size=17,weight=750,align='end')
-            txt(925,yy,f'{c[key]/pairs:.1%}  ·  {c[key]}/{pairs}',size=17,weight=750,align='end')
-            yy+=31
-        yy+=22
-    out.append(f'<path d="M34 {footer}h892" stroke="#425870"/>')
-    txt(34,footer+30,'Coverage = projects using the skill ÷ all projects. Skill share = mentions ÷ all skill mentions.','#c2d5e9',16)
-    txt(34,footer+57,'Projects can use several skills. Skill shares sum to 100% before rounding. Not proficiency scores.','#c2d5e9',16)
+            txt(25,yy+11,label,size=17,weight=570)
+            txt(402,yy+11,f'{c[key]/total:.0%}',size=18,weight=770,align='end')
+            txt(495,yy+11,f'{c[key]/pairs:.1%}','#bed3e6',18,570,'end')
+            out.append(f'<rect x="25" y="{yy+21}" width="282" height="5" rx="2.5" fill="#31465b"/>')
+            out.append(f'<rect x="25" y="{yy+21}" width="{282*c[key]/total:.3f}" height="5" rx="2.5" fill="{color}"/>')
+            yy+=46
+    out.append(f'<path d="M24 {footer}h472" stroke="#425870"/>')
+    txt(24,footer+25,f'Coverage: skill count ÷ {total} projects','#caddf0',15)
+    txt(24,footer+49,f'Skill share: skill count ÷ {pairs} documented pairs','#caddf0',15)
+    txt(24,footer+73,'Projects can count in several skills. Not proficiency ratings.','#a6bed3',14)
     return '\n'.join(out+['</g></svg>',''])
 if __name__=='__main__':
     rendered=render()

@@ -16,6 +16,14 @@ I investigate payment and settlement exceptions, build controls that can be chec
 
 > **Start here:** [Read the evidence](#evidence-at-a-glance) to see the results, [browse the workbenches](#02--open-a-workbench) for the methods, or [play a case](#01--play-the-operations-arcade) to make the call yourself.
 
+## Latest project release
+
+**Market Data Entitlement Census** · 16 Dec 2026 · Python, Jupyter, and operational controls
+
+Which idle market-data licenses can go to owner review without cutting backup coverage? Explore six live controls and 32 weekly snapshots built from 6.4 million synthetic seat records.
+
+[Open the live demo](https://market-data-renewal-desk.guidingporcupine32.chatgpt.site) · [View the source](https://github.com/rpate2000/market-data-entitlement-census) · [Browse all projects and demos](./PROJECTS.md)
+
 ## Evidence at a glance
 
 ![Evidence board: checkout failure 4.3% to 33.0%; median settlement misses 56 to 44; credit cases flagged 122 to 159.](./review-evidence.svg)

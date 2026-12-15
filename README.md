@@ -89,6 +89,14 @@ Grouped by how I use them. Select a badge to see relevant project evidence or pr
 [![Bloomberg · Familiarity](./skill-badges/42-bloomberg-familiarity.svg)](https://rydham-patel-portfolio.vercel.app/#skills)
 [![Reuters · Familiarity](./skill-badges/43-reuters-familiarity.svg)](https://rydham-patel-portfolio.vercel.app/#skills)
 
+## Skills in Projects
+
+![Skills in Projects: documented methods and business skills, counted per public project. Open the evidence ledger for the project-by-project breakdown.](./skills-in-projects.svg)
+
+[Open the full-size chart](./skills-in-projects.svg) · [Project-by-project evidence ledger](./skills-evidence.tsv) · [Browse projects and demos](./PROJECTS.md)
+
+Project coverage divides by all audited projects; skill share divides by all documented project-skill pairs. Neither measures proficiency. Counts are based on working artifacts documented in each project. One project can count toward several skills. Power BI counts editable semantic-model evidence, not a verified Desktop run.
+
 ## 01 / Play the Operations Arcade
 
 [![Open the Operations Arcade with two playable games](./review-arcade.svg)](https://rpate2000.github.io/rpate2000/)

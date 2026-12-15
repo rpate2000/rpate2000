@@ -4,6 +4,11 @@ Public case studies with reproducible synthetic data. This catalogue is separate
 
 | Case study | What it demonstrates | Open |
 | --- | --- | --- |
+| Payment Return Tail | Measure returns and unresolved outcomes with a full-scale SQL and Python audit. | [Runnable SQL audit](https://github.com/rpate2000/payment-return-tail/blob/main/tail.py) · [Code](https://github.com/rpate2000/payment-return-tail) |
+| Coupon Cash Forecast | Backtest projected coupon cash against a chronological holdout. | [Jupyter notebook](https://github.com/rpate2000/coupon-cash-forecast/blob/main/Coupon%20Cash%20Forecast.ipynb) · [Code](https://github.com/rpate2000/coupon-cash-forecast) |
+| Collateral Haircut Ladder | Stress-test collateral headroom with an editable formula workbook. | [Excel model](https://github.com/rpate2000/collateral-haircut-ladder/blob/main/Collateral-Haircut-Ladder.xlsx) · [Code](https://github.com/rpate2000/collateral-haircut-ladder) |
+| Payroll Amendment Ledger | Replay amended payroll outcomes without double-counting duplicate events. | [Pipeline and demo commands](https://github.com/rpate2000/payroll-amendment-ledger/blob/main/replay.py) · [Code](https://github.com/rpate2000/payroll-amendment-ledger) |
+| Overtime Equity Lens | Separate shift mix from overtime award differences. | [Evidence chart](https://github.com/rpate2000/overtime-equity-lens/blob/main/opportunity.svg) · [Code](https://github.com/rpate2000/overtime-equity-lens) |
 | Merchant Fee Cliff | Compare merchant fee tiers and audit invoice results in SQLite. | [Demo](https://rydham-analytics-demos-dec16.vercel.app/merchant-fee-cliff/) · [Code](https://github.com/rpate2000/merchant-fee-cliff) |
 | Dividend Reclaim Queue | Compare filing queues under deadlines, evidence constraints, and staffing limits. | [Demo](https://rydham-analytics-demos-dec16.vercel.app/dividend-reclaim-queue/) · [Code](https://github.com/rpate2000/dividend-reclaim-queue) |
 | Stockout Blind Spot | Estimate censored demand with a reproducible backtest and Excel model. | [Demo](https://rydham-analytics-demos-dec16.vercel.app/stockout-blind-spot/) · [Code](https://github.com/rpate2000/stockout-blind-spot) |

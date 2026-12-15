@@ -4,6 +4,7 @@ Public case studies with reproducible synthetic data. This catalogue is separate
 
 | Case study | What it demonstrates | Open |
 | --- | --- | --- |
+| Market Data Entitlement Census | Test which idle licenses can go to owner review without cutting critical desk coverage. | [Python demo via README](https://github.com/rpate2000/market-data-entitlement-census#market-data-entitlement-census) · [Notebook](https://github.com/rpate2000/market-data-entitlement-census/blob/main/Census.ipynb) |
 | Payment Return Tail | Measure returns and unresolved outcomes with a full-scale SQL and Python audit. | [Runnable SQL audit](https://github.com/rpate2000/payment-return-tail/blob/main/tail.py) · [Code](https://github.com/rpate2000/payment-return-tail) |
 | Coupon Cash Forecast | Backtest projected coupon cash against a chronological holdout. | [Jupyter notebook](https://github.com/rpate2000/coupon-cash-forecast/blob/main/Coupon%20Cash%20Forecast.ipynb) · [Code](https://github.com/rpate2000/coupon-cash-forecast) |
 | Collateral Haircut Ladder | Stress-test collateral headroom with an editable formula workbook. | [Excel model](https://github.com/rpate2000/collateral-haircut-ladder/blob/main/Collateral-Haircut-Ladder.xlsx) · [Code](https://github.com/rpate2000/collateral-haircut-ladder) |

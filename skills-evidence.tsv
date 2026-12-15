@@ -32,3 +32,4 @@ coupon-cash-forecast	py,jupyter,charts,qa,capital
 collateral-haircut-ladder	py,excel,charts,qa,capital,controls
 payroll-amendment-ledger	py,pipeline,qa,workforce,controls
 overtime-equity-lens	py,charts,qa,workforce
+market-data-entitlement-census	py,jupyter,charts,qa,capital,controls

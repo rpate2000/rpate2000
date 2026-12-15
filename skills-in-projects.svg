@@ -1,84 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 729" role="img" aria-labelledby="heading reading"><title id="heading">Skills in Projects</title><desc id="reading">32 projects and 169 skill mentions. Python / quantitative analysis: 32 of 32 projects (100.0%); 32 of 169 skill mentions (18.9%); SQL / SQLite: 21 of 32 projects (65.6%); 21 of 169 skill mentions (12.4%); Dashboard and visual analysis: 30 of 32 projects (93.8%); 30 of 169 skill mentions (17.8%); Testing and QA: 32 of 32 projects (100.0%); 32 of 169 skill mentions (18.9%); Excel formula workbooks: 4 of 32 projects (12.5%); 4 of 169 skill mentions (2.4%); Jupyter notebooks: 1 of 32 projects (3.1%); 1 of 169 skill mentions (0.6%); Data pipelines: 1 of 32 projects (3.1%); 1 of 169 skill mentions (0.6%); Power BI semantic model: 1 of 32 projects (3.1%); 1 of 169 skill mentions (0.6%); Capital markets and custody: 11 of 32 projects (34.4%); 11 of 169 skill mentions (6.5%); Payments and investigations: 7 of 32 projects (21.9%); 7 of 169 skill mentions (4.1%); Reconciliation and controls: 17 of 32 projects (53.1%); 17 of 169 skill mentions (10.1%); Retail analytics: 5 of 32 projects (15.6%); 5 of 169 skill mentions (3.0%); Service and workforce analytics: 6 of 32 projects (18.8%); 6 of 169 skill mentions (3.6%); KYC and onboarding: 1 of 32 projects (3.1%); 1 of 169 skill mentions (0.6%). Projects can appear under multiple skills.</desc>
-<rect x="2" y="2" width="956" height="725" rx="22" fill="#111c2b" stroke="#2c4258" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 966" role="img" aria-labelledby="heading reading"><title id="heading">Skills in Projects</title><desc id="reading">32 public projects and 169 documented project-skill pairs. Project coverage divides the per-skill project count by all projects. Skill share divides that count by all project-skill pairs. Neither measures proficiency. Python / quantitative analysis: 32 of 32 projects (100.0% coverage); 32 of 169 pairs (18.9% skill share); SQL / SQLite: 21 of 32 projects (65.6% coverage); 21 of 169 pairs (12.4% skill share); Dashboard and visual analysis: 30 of 32 projects (93.8% coverage); 30 of 169 pairs (17.8% skill share); Testing and QA: 32 of 32 projects (100.0% coverage); 32 of 169 pairs (18.9% skill share); Excel formula workbooks: 4 of 32 projects (12.5% coverage); 4 of 169 pairs (2.4% skill share); Jupyter notebooks: 1 of 32 projects (3.1% coverage); 1 of 169 pairs (0.6% skill share); Data pipelines: 1 of 32 projects (3.1% coverage); 1 of 169 pairs (0.6% skill share); Power BI semantic model: 1 of 32 projects (3.1% coverage); 1 of 169 pairs (0.6% skill share); Capital markets and custody: 11 of 32 projects (34.4% coverage); 11 of 169 pairs (6.5% skill share); Payments and investigations: 7 of 32 projects (21.9% coverage); 7 of 169 pairs (4.1% skill share); Reconciliation and controls: 17 of 32 projects (53.1% coverage); 17 of 169 pairs (10.1% skill share); Retail analytics: 5 of 32 projects (15.6% coverage); 5 of 169 pairs (3.0% skill share); Service and workforce analytics: 6 of 32 projects (18.8% coverage); 6 of 169 pairs (3.6% skill share); KYC and onboarding: 1 of 32 projects (3.1% coverage); 1 of 169 pairs (0.6% skill share)</desc>
+<rect x="1" y="1" width="518" height="964" rx="18" fill="#101b2a" stroke="#304759" stroke-width="2"/>
 <g font-family="system-ui,Segoe UI,sans-serif">
-<text x="34" y="56" fill="#edf5ff" font-size="31" font-weight="800" text-anchor="start">SKILLS IN PROJECTS</text>
-<text x="34" y="88" fill="#c2d5e9" font-size="22" font-weight="450" text-anchor="start">32 public projects · evidence as of 2026-12-16</text>
-<text x="926" y="52" fill="#67d6bf" font-size="32" font-weight="800" text-anchor="end">32</text>
-<text x="735" y="112" fill="#c2d5e9" font-size="14" font-weight="750" text-anchor="end">PROJECT COVERAGE</text>
-<text x="925" y="112" fill="#c2d5e9" font-size="14" font-weight="750" text-anchor="end">SKILL SHARE</text>
-<text x="34" y="130" fill="#67d6bf" font-size="17" font-weight="800" text-anchor="start">METHODS AND TOOLS</text>
-<text x="34" y="162" fill="#edf5ff" font-size="20" font-weight="530" text-anchor="start">Python / quantitative analysis</text>
-<rect x="410" y="149" width="215" height="10" rx="5" fill="#30445a"/>
-<rect x="410" y="149" width="215.000" height="10" rx="5" fill="#67d6bf"/>
-<text x="735" y="162" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">100%  ·  32/32</text>
-<text x="925" y="162" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">18.9%  ·  32/169</text>
-<text x="34" y="193" fill="#edf5ff" font-size="20" font-weight="530" text-anchor="start">SQL / SQLite</text>
-<rect x="410" y="180" width="215" height="10" rx="5" fill="#30445a"/>
-<rect x="410" y="180" width="141.094" height="10" rx="5" fill="#67d6bf"/>
-<text x="735" y="193" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">66%  ·  21/32</text>
-<text x="925" y="193" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">12.4%  ·  21/169</text>
-<text x="34" y="224" fill="#edf5ff" font-size="20" font-weight="530" text-anchor="start">Dashboard and visual analysis</text>
-<rect x="410" y="211" width="215" height="10" rx="5" fill="#30445a"/>
-<rect x="410" y="211" width="201.562" height="10" rx="5" fill="#67d6bf"/>
-<text x="735" y="224" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">94%  ·  30/32</text>
-<text x="925" y="224" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">17.8%  ·  30/169</text>
-<text x="34" y="255" fill="#edf5ff" font-size="20" font-weight="530" text-anchor="start">Testing and QA</text>
-<rect x="410" y="242" width="215" height="10" rx="5" fill="#30445a"/>
-<rect x="410" y="242" width="215.000" height="10" rx="5" fill="#67d6bf"/>
-<text x="735" y="255" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">100%  ·  32/32</text>
-<text x="925" y="255" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">18.9%  ·  32/169</text>
-<text x="34" y="286" fill="#edf5ff" font-size="20" font-weight="530" text-anchor="start">Excel formula workbooks</text>
-<rect x="410" y="273" width="215" height="10" rx="5" fill="#30445a"/>
-<rect x="410" y="273" width="26.875" height="10" rx="5" fill="#67d6bf"/>
-<text x="735" y="286" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">12%  ·  4/32</text>
-<text x="925" y="286" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">2.4%  ·  4/169</text>
-<text x="34" y="317" fill="#edf5ff" font-size="20" font-weight="530" text-anchor="start">Jupyter notebooks</text>
-<rect x="410" y="304" width="215" height="10" rx="5" fill="#30445a"/>
-<rect x="410" y="304" width="6.719" height="10" rx="5" fill="#67d6bf"/>
-<text x="735" y="317" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">3%  ·  1/32</text>
-<text x="925" y="317" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">0.6%  ·  1/169</text>
-<text x="34" y="348" fill="#edf5ff" font-size="20" font-weight="530" text-anchor="start">Data pipelines</text>
-<rect x="410" y="335" width="215" height="10" rx="5" fill="#30445a"/>
-<rect x="410" y="335" width="6.719" height="10" rx="5" fill="#67d6bf"/>
-<text x="735" y="348" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">3%  ·  1/32</text>
-<text x="925" y="348" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">0.6%  ·  1/169</text>
-<text x="34" y="379" fill="#edf5ff" font-size="20" font-weight="530" text-anchor="start">Power BI semantic model</text>
-<rect x="410" y="366" width="215" height="10" rx="5" fill="#30445a"/>
-<rect x="410" y="366" width="6.719" height="10" rx="5" fill="#67d6bf"/>
-<text x="735" y="379" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">3%  ·  1/32</text>
-<text x="925" y="379" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">0.6%  ·  1/169</text>
-<text x="34" y="432" fill="#ffbc83" font-size="17" font-weight="800" text-anchor="start">BUSINESS APPLICATIONS</text>
-<text x="34" y="464" fill="#edf5ff" font-size="20" font-weight="530" text-anchor="start">Capital markets and custody</text>
-<rect x="410" y="451" width="215" height="10" rx="5" fill="#30445a"/>
-<rect x="410" y="451" width="73.906" height="10" rx="5" fill="#ffbc83"/>
-<text x="735" y="464" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">34%  ·  11/32</text>
-<text x="925" y="464" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">6.5%  ·  11/169</text>
-<text x="34" y="495" fill="#edf5ff" font-size="20" font-weight="530" text-anchor="start">Payments and investigations</text>
-<rect x="410" y="482" width="215" height="10" rx="5" fill="#30445a"/>
-<rect x="410" y="482" width="47.031" height="10" rx="5" fill="#ffbc83"/>
-<text x="735" y="495" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">22%  ·  7/32</text>
-<text x="925" y="495" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">4.1%  ·  7/169</text>
-<text x="34" y="526" fill="#edf5ff" font-size="20" font-weight="530" text-anchor="start">Reconciliation and controls</text>
-<rect x="410" y="513" width="215" height="10" rx="5" fill="#30445a"/>
-<rect x="410" y="513" width="114.219" height="10" rx="5" fill="#ffbc83"/>
-<text x="735" y="526" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">53%  ·  17/32</text>
-<text x="925" y="526" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">10.1%  ·  17/169</text>
-<text x="34" y="557" fill="#edf5ff" font-size="20" font-weight="530" text-anchor="start">Retail analytics</text>
-<rect x="410" y="544" width="215" height="10" rx="5" fill="#30445a"/>
-<rect x="410" y="544" width="33.594" height="10" rx="5" fill="#ffbc83"/>
-<text x="735" y="557" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">16%  ·  5/32</text>
-<text x="925" y="557" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">3.0%  ·  5/169</text>
-<text x="34" y="588" fill="#edf5ff" font-size="20" font-weight="530" text-anchor="start">Service and workforce analytics</text>
-<rect x="410" y="575" width="215" height="10" rx="5" fill="#30445a"/>
-<rect x="410" y="575" width="40.312" height="10" rx="5" fill="#ffbc83"/>
-<text x="735" y="588" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">19%  ·  6/32</text>
-<text x="925" y="588" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">3.6%  ·  6/169</text>
-<text x="34" y="619" fill="#edf5ff" font-size="20" font-weight="530" text-anchor="start">KYC and onboarding</text>
-<rect x="410" y="606" width="215" height="10" rx="5" fill="#30445a"/>
-<rect x="410" y="606" width="6.719" height="10" rx="5" fill="#ffbc83"/>
-<text x="735" y="619" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">3%  ·  1/32</text>
-<text x="925" y="619" fill="#edf5ff" font-size="17" font-weight="750" text-anchor="end">0.6%  ·  1/169</text>
-<path d="M34 651h892" stroke="#425870"/>
-<text x="34" y="681" fill="#c2d5e9" font-size="16" font-weight="450" text-anchor="start">Coverage = projects using the skill ÷ all projects. Skill share = mentions ÷ all skill mentions.</text>
-<text x="34" y="708" fill="#c2d5e9" font-size="16" font-weight="450" text-anchor="start">Projects can use several skills. Skill shares sum to 100% before rounding. Not proficiency scores.</text>
+<text x="23" y="43" fill="#eff5fa" font-size="32" font-weight="750" text-anchor="start">Skills in Projects</text>
+<text x="24" y="73" fill="#caddf0" font-size="20" font-weight="600" text-anchor="start">32 public projects  /  169 skill pairs</text>
+<text x="24" y="101" fill="#a6bed3" font-size="15" font-weight="470" text-anchor="start">Evidence as of 2026-12-16</text>
+<text x="402" y="130" fill="#caddf0" font-size="16" font-weight="670" text-anchor="end">Coverage</text>
+<text x="495" y="130" fill="#caddf0" font-size="16" font-weight="670" text-anchor="end">Skill share</text>
+<rect x="18" y="143" width="484" height="32" rx="8" fill="#213448"/>
+<text x="25" y="165" fill="#67d6bf" font-size="14" font-weight="800" text-anchor="start">METHODS AND TOOLS</text>
+<text x="25" y="196" fill="#eff5fa" font-size="17" font-weight="570" text-anchor="start">Python / quantitative analysis</text>
+<text x="402" y="196" fill="#eff5fa" font-size="18" font-weight="770" text-anchor="end">100%</text>
+<text x="495" y="196" fill="#bed3e6" font-size="18" font-weight="570" text-anchor="end">18.9%</text>
+<rect x="25" y="206" width="282" height="5" rx="2.5" fill="#31465b"/>
+<rect x="25" y="206" width="282.000" height="5" rx="2.5" fill="#67d6bf"/>
+<text x="25" y="242" fill="#eff5fa" font-size="17" font-weight="570" text-anchor="start">SQL / SQLite</text>
+<text x="402" y="242" fill="#eff5fa" font-size="18" font-weight="770" text-anchor="end">66%</text>
+<text x="495" y="242" fill="#bed3e6" font-size="18" font-weight="570" text-anchor="end">12.4%</text>
+<rect x="25" y="252" width="282" height="5" rx="2.5" fill="#31465b"/>
+<rect x="25" y="252" width="185.062" height="5" rx="2.5" fill="#67d6bf"/>
+<text x="25" y="288" fill="#eff5fa" font-size="17" font-weight="570" text-anchor="start">Dashboard and visual analysis</text>
+<text x="402" y="288" fill="#eff5fa" font-size="18" font-weight="770" text-anchor="end">94%</text>
+<text x="495" y="288" fill="#bed3e6" font-size="18" font-weight="570" text-anchor="end">17.8%</text>
+<rect x="25" y="298" width="282" height="5" rx="2.5" fill="#31465b"/>
+<rect x="25" y="298" width="264.375" height="5" rx="2.5" fill="#67d6bf"/>
+<text x="25" y="334" fill="#eff5fa" font-size="17" font-weight="570" text-anchor="start">Testing and QA</text>
+<text x="402" y="334" fill="#eff5fa" font-size="18" font-weight="770" text-anchor="end">100%</text>
+<text x="495" y="334" fill="#bed3e6" font-size="18" font-weight="570" text-anchor="end">18.9%</text>
+<rect x="25" y="344" width="282" height="5" rx="2.5" fill="#31465b"/>
+<rect x="25" y="344" width="282.000" height="5" rx="2.5" fill="#67d6bf"/>
+<text x="25" y="380" fill="#eff5fa" font-size="17" font-weight="570" text-anchor="start">Excel formula workbooks</text>
+<text x="402" y="380" fill="#eff5fa" font-size="18" font-weight="770" text-anchor="end">12%</text>
+<text x="495" y="380" fill="#bed3e6" font-size="18" font-weight="570" text-anchor="end">2.4%</text>
+<rect x="25" y="390" width="282" height="5" rx="2.5" fill="#31465b"/>
+<rect x="25" y="390" width="35.250" height="5" rx="2.5" fill="#67d6bf"/>
+<text x="25" y="426" fill="#eff5fa" font-size="17" font-weight="570" text-anchor="start">Jupyter notebooks</text>
+<text x="402" y="426" fill="#eff5fa" font-size="18" font-weight="770" text-anchor="end">3%</text>
+<text x="495" y="426" fill="#bed3e6" font-size="18" font-weight="570" text-anchor="end">0.6%</text>
+<rect x="25" y="436" width="282" height="5" rx="2.5" fill="#31465b"/>
+<rect x="25" y="436" width="8.812" height="5" rx="2.5" fill="#67d6bf"/>
+<text x="25" y="472" fill="#eff5fa" font-size="17" font-weight="570" text-anchor="start">Data pipelines</text>
+<text x="402" y="472" fill="#eff5fa" font-size="18" font-weight="770" text-anchor="end">3%</text>
+<text x="495" y="472" fill="#bed3e6" font-size="18" font-weight="570" text-anchor="end">0.6%</text>
+<rect x="25" y="482" width="282" height="5" rx="2.5" fill="#31465b"/>
+<rect x="25" y="482" width="8.812" height="5" rx="2.5" fill="#67d6bf"/>
+<text x="25" y="518" fill="#eff5fa" font-size="17" font-weight="570" text-anchor="start">Power BI semantic model</text>
+<text x="402" y="518" fill="#eff5fa" font-size="18" font-weight="770" text-anchor="end">3%</text>
+<text x="495" y="518" fill="#bed3e6" font-size="18" font-weight="570" text-anchor="end">0.6%</text>
+<rect x="25" y="528" width="282" height="5" rx="2.5" fill="#31465b"/>
+<rect x="25" y="528" width="8.812" height="5" rx="2.5" fill="#67d6bf"/>
+<rect x="18" y="553" width="484" height="32" rx="8" fill="#213448"/>
+<text x="25" y="575" fill="#ffbc83" font-size="14" font-weight="800" text-anchor="start">BUSINESS APPLICATIONS</text>
+<text x="25" y="606" fill="#eff5fa" font-size="17" font-weight="570" text-anchor="start">Capital markets and custody</text>
+<text x="402" y="606" fill="#eff5fa" font-size="18" font-weight="770" text-anchor="end">34%</text>
+<text x="495" y="606" fill="#bed3e6" font-size="18" font-weight="570" text-anchor="end">6.5%</text>
+<rect x="25" y="616" width="282" height="5" rx="2.5" fill="#31465b"/>
+<rect x="25" y="616" width="96.938" height="5" rx="2.5" fill="#ffbc83"/>
+<text x="25" y="652" fill="#eff5fa" font-size="17" font-weight="570" text-anchor="start">Payments and investigations</text>
+<text x="402" y="652" fill="#eff5fa" font-size="18" font-weight="770" text-anchor="end">22%</text>
+<text x="495" y="652" fill="#bed3e6" font-size="18" font-weight="570" text-anchor="end">4.1%</text>
+<rect x="25" y="662" width="282" height="5" rx="2.5" fill="#31465b"/>
+<rect x="25" y="662" width="61.688" height="5" rx="2.5" fill="#ffbc83"/>
+<text x="25" y="698" fill="#eff5fa" font-size="17" font-weight="570" text-anchor="start">Reconciliation and controls</text>
+<text x="402" y="698" fill="#eff5fa" font-size="18" font-weight="770" text-anchor="end">53%</text>
+<text x="495" y="698" fill="#bed3e6" font-size="18" font-weight="570" text-anchor="end">10.1%</text>
+<rect x="25" y="708" width="282" height="5" rx="2.5" fill="#31465b"/>
+<rect x="25" y="708" width="149.812" height="5" rx="2.5" fill="#ffbc83"/>
+<text x="25" y="744" fill="#eff5fa" font-size="17" font-weight="570" text-anchor="start">Retail analytics</text>
+<text x="402" y="744" fill="#eff5fa" font-size="18" font-weight="770" text-anchor="end">16%</text>
+<text x="495" y="744" fill="#bed3e6" font-size="18" font-weight="570" text-anchor="end">3.0%</text>
+<rect x="25" y="754" width="282" height="5" rx="2.5" fill="#31465b"/>
+<rect x="25" y="754" width="44.062" height="5" rx="2.5" fill="#ffbc83"/>
+<text x="25" y="790" fill="#eff5fa" font-size="17" font-weight="570" text-anchor="start">Service and workforce analytics</text>
+<text x="402" y="790" fill="#eff5fa" font-size="18" font-weight="770" text-anchor="end">19%</text>
+<text x="495" y="790" fill="#bed3e6" font-size="18" font-weight="570" text-anchor="end">3.6%</text>
+<rect x="25" y="800" width="282" height="5" rx="2.5" fill="#31465b"/>
+<rect x="25" y="800" width="52.875" height="5" rx="2.5" fill="#ffbc83"/>
+<text x="25" y="836" fill="#eff5fa" font-size="17" font-weight="570" text-anchor="start">KYC and onboarding</text>
+<text x="402" y="836" fill="#eff5fa" font-size="18" font-weight="770" text-anchor="end">3%</text>
+<text x="495" y="836" fill="#bed3e6" font-size="18" font-weight="570" text-anchor="end">0.6%</text>
+<rect x="25" y="846" width="282" height="5" rx="2.5" fill="#31465b"/>
+<rect x="25" y="846" width="8.812" height="5" rx="2.5" fill="#ffbc83"/>
+<path d="M24 871h472" stroke="#425870"/>
+<text x="24" y="896" fill="#caddf0" font-size="15" font-weight="470" text-anchor="start">Coverage: skill count ÷ 32 projects</text>
+<text x="24" y="920" fill="#caddf0" font-size="15" font-weight="470" text-anchor="start">Skill share: skill count ÷ 169 documented pairs</text>
+<text x="24" y="944" fill="#a6bed3" font-size="14" font-weight="470" text-anchor="start">Projects can count in several skills. Not proficiency ratings.</text>
 </g></svg>

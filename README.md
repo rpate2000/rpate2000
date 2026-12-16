@@ -18,11 +18,15 @@ I investigate payment and settlement exceptions, build controls that can be chec
 
 ## Latest project release
 
-**Market Data Entitlement Census** · 16 Dec 2026 · Python, Jupyter, and operational controls
+**17 Dec 2026 · Five case studies · 30.57 million synthetic records audited**
 
-Which idle market-data licenses can go to owner review without cutting backup coverage? Explore six live controls and 32 weekly snapshots built from 6.4 million synthetic seat records.
+- **Ownership Prism** (Recursive SQLite): Trace ownership through weighted paths and separate unresolved evidence from threshold decisions. [Demo](https://rydham-ops-dec17.vercel.app/ownership-lookthrough-review/) · [Source](https://github.com/rpate2000/ownership-lookthrough-review)
+- **ETF Basket Substitution** (Executed Python notebook): Choose eligible ETF basket substitutes subject to tracking, fee, sector, and lot rules. [Demo](https://rpate2000.github.io/etf-basket-substitution/) · [Source](https://github.com/rpate2000/etf-basket-substitution)
+- **Supplier Discount Window** (Excel formula model): Choose which supplier invoices to pay early after approval delays and financing costs. [Demo](https://rpate2000.github.io/supplier-discount-window/) · [Source](https://github.com/rpate2000/supplier-discount-window)
+- **Confirmation Aging Desk** (Event replay and UAT): Prioritize unconfirmed trades approaching cutoff without adding review capacity. [Demo](https://rydham-ops-dec17.vercel.app/confirmation-aging-desk/) · [Source](https://github.com/rpate2000/confirmation-aging-desk)
+- **Branch Cash Denomination Planner** (Decision simulation): Compare priority cash service and routine fulfillment when individual note denominations are scarce. [Demo](https://rpate2000.github.io/branch-cash-denomination-planner/) · [Source](https://github.com/rpate2000/branch-cash-denomination-planner)
 
-[Open the live demo](https://market-data-renewal-desk.guidingporcupine32.chatgpt.site) · [View the source](https://github.com/rpate2000/market-data-entitlement-census) · [Browse all projects and demos](./PROJECTS.md)
+[Browse all projects and demos](./PROJECTS.md)
 
 ## Evidence at a glance
 

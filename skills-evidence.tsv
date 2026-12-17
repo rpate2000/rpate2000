@@ -1,4 +1,4 @@
-# As of 2026-12-17
+# As of 2026-12-18
 repository	skills
 kyc-onboarding-control-tower	py,sql,charts,qa,kyc
 merchant-fee-cliff	py,sql,charts,qa,payments
@@ -38,3 +38,8 @@ etf-basket-substitution	py,jupyter,charts,qa,capital
 supplier-discount-window	excel,py,charts,qa,payments
 confirmation-aging-desk	pipeline,py,charts,qa,capital,controls
 branch-cash-denomination-planner	py,charts,qa,payments
+iso-status-lifecycle	py,sql,charts,qa,payments,controls
+nostro-buffer-backtest	py,charts,qa,payments,controls
+fund-nav-tolerance-budget	py,excel,charts,qa,capital,controls
+shrinkage-forecast-calibration	py,charts,qa,workforce
+grievance-deadline-ledger	py,pipeline,charts,qa,controls

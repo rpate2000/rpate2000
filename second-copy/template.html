@@ -1,0 +1,41 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Second Copy · Duplicate invoice review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ed;color:#193b37;font:16px/1.45 Arial,sans-serif;font-variant-numeric:tabular-nums}main{width:min(1120px,92%);margin:auto;padding:22px 0 50px}header,section,.line{display:flex;align-items:center;justify-content:space-between;gap:14px}header{border-bottom:2px solid;padding-bottom:16px}header b{font: bold 24px Georgia;letter-spacing:-1px}small,label,header span{font: bold 12px/1.5 monospace;letter-spacing:1px;text-transform:uppercase}h1{font:normal clamp(32px,4.3vw,58px)/1.05 Georgia;letter-spacing:-.04em;margin:28px 0 12px}p{margin:8px 0 20px}section{background:#193b37;color:white;padding:20px;gap:4%;flex-wrap:wrap}label{flex:1}input,select{width:100%;display:block;margin-top:10px;accent-color:#f1b078;min-height:32px}output{float:right;font-size:15px;color:#ffcc98}select,button{font:16px Arial;padding:10px 14px;border:1px solid #bac9bf;color:inherit;background:transparent;cursor:pointer;border-radius:4px}option{color:black}button:hover,button:focus-visible{background:#f7f5ed;color:#193b37}article{display:grid;grid-template-columns:1.35fr 1fr;gap:5%;margin:26px 0}h2{font:normal 26px Georgia;margin:0 0 16px}strong{font:normal 44px Georgia}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:right;padding:12px 2px;border-bottom:1px solid #c8cfc6}th:first-child,td:first-child{text-align:left}th{font-size:12px}td:last-child{color:#904021;font-weight:bold}figure{margin:0}svg{display:block;width:100%}aside{border-top:1px solid;padding-top:16px}summary{cursor:pointer;font-weight:bold}.hint{font-size:14px}.rust{color:#98401d}a{color:inherit}
+@media(max-width:810px){article{display:block}figure{margin-bottom:26px}section{gap:14px}label{flex:1 1 38%}header span{font-size:10px}header b{font-size:20px}strong{font-size:34px}table{font-size:13px}}
+@media(max-width:490px){label:first-child{flex-basis:100%}section{padding:14px}label{letter-spacing:0;font-size:11px}section button{width:100%}small{font-size:10px}strong{font-size:29px}header span{max-width:130px;text-align:right}}
+</style>
+<main><header><b>◫ &nbsp;Second Copy</b><span>Accounts payable / Synthetic data</span></header>
+<h1>Which invoices deserve a second look?</h1>
+<p>Compare duplicate detection against a baseline of 75 points and 200 reviews per day.</p>
+<section aria-label="Review policy"><label>Queue<select id="scope"><option value="All">All channels</option><option>Portal</option><option>Email</option><option>EDI</option></select></label>
+<label>Min. score <output id="o1"></output><input id="score" type="range" min="40" max="100" step="5" value="65"></label>
+<label>Daily limit <output id="o2"></output><input id="cap" type="range" min="0" max="500" step="25" value="200"></label><button id="reset">Reset to baseline</button></section>
+<article><figure><div class=line><div><small>Duplicates caught</small><br><strong id="hits"></strong></div><div><small>Recall</small><br><strong id="recall"></strong></div><div><small>Precision</small><br><strong id="precision"></strong></div></div>
+<svg id="plot" viewBox="0 0 490 250" role="img" aria-label="Share of duplicates caught by minimum score at the selected daily limit"></svg>
+<div class="line hint"><span>Minimum score · bar height shows recall</span><b class=rust>■ Selected</b></div></figure>
+<div><h2>What changed</h2><table><thead><tr><th>120 days</th><th>Baseline</th><th>Current</th><th>Change</th></tr></thead><tbody id="rows"></tbody></table><p id="insight" aria-live="polite"></p></div></article>
+<aside><small>Quick facts</small><p id="facts"></p><details><summary>How the review queue works</summary><p>Each day, eligible invoices are ranked by score, then higher rupee value, then submission ID. Unreviewed items do not carry over. A close reference earns 30 points, an exact one 50. Matching amount adds 25, a matching order 15 and a gap of seven days or less 10.</p><p>Recall is the share of known duplicates caught. Precision is the share of reviews that found a duplicate. A false flag is a legitimate submission reviewed. Each channel gets the entire daily limit when selected. The baseline uses that same channel.</p><p>These are aggregate results from six million simulated submissions. Reviewers are assumed to classify perfectly. The value caught is exposure in Indian rupees, not savings.</p></details></aside></main>
+<script>
+const data=__DATA__,el=id=>document.getElementById(id),num=x=>x.toLocaleString('en-US'),pct=x=>(100*x).toFixed(1)+'%';
+function evaluateQueue(q,t,c){
+let n=0,h=0,v=0;
+for(const [limit,s,r,d,a] of q.rows)if(limit<=c&&s>=t){n+=r;h+=d;v+=a}
+return [n,h,n-h,q.d-h,v]
+}
+function render(){
+const q=data[el('scope').value],t=+el('score').value,c=+el('cap').value,b=evaluateQueue(q,75,200),a=evaluateQueue(q,t,c);
+el('o1').value=t;el('o2').value=c;
+el('hits').textContent=num(a[1]);el('recall').textContent=pct(a[1]/q.d);el('precision').textContent=a[0]?pct(a[1]/a[0]):'—';
+let chart='';
+for(let i=0;i<=4;i++){let y=213-i*47;chart+='<path stroke="#c8cfc6" d="M43 '+y+'H490"/><text x="38" y="'+(y+4)+'" text-anchor="end">'+i*25+'%</text>'}
+for(let i=0;i<13;i++){let s=40+i*5,x=50+i*34,h=evaluateQueue(q,s,c)[1]/q.d;
+chart+='<g fill="'+(s===t?'#98401d':'#196859')+'"><title>Score '+s+' or higher catches '+pct(h)+' of duplicates</title><rect x="'+x+'" y="'+(213-188*h)+'" width="23" height="'+188*h+'"/><text x="'+(x+11)+'" y="235" text-anchor="middle">'+s+'</text></g>'}
+el('plot').innerHTML='<g font-family="Arial" font-size="13" fill="#193b37">'+chart+'</g>';
+el('rows').innerHTML=['Reviews','Caught','False flags','Missed','Value (₹M)'].map((l,i)=>{let f=x=>i===4?(x/1e6).toFixed(2):num(x),d=a[i]-b[i];return '<tr><td>'+l+'</td><td>'+f(b[i])+'</td><td>'+f(a[i])+'</td><td>'+(d>0?'+':'')+f(d)+'</td></tr>'}).join('');
+let delta=(d,k)=>d===0?'no change in '+k:num(Math.abs(d))+(d>0?' more ':' fewer ')+k;
+el('insight').textContent=!c?'No review capacity. All duplicates are missed and precision is undefined.':a.every((x,i)=>x===b[i])?'No change from the baseline outcomes.':'Compared with baseline, '+delta(a[1]-b[1],'duplicates caught')+' and '+delta(a[2]-b[2],'false flags')+'.';
+el('facts').textContent=num(q.n)+' submissions · '+num(q.d)+' known duplicates · ₹'+num(a[4])+' in duplicate invoices caught over 120 days.';
+}
+for(const id of ['scope','score','cap'])el(id).oninput=render;
+el('reset').onclick=()=>{el('score').value=75;el('cap').value=200;render()};render()
+</script></html>
